@@ -1,0 +1,95 @@
+/* Global styles */
+body {
+  font-family: 'Segan', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header styles */
+header {
+  background-color: #f15a29;
+  padding: 1rem;
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+}
+nav li {
+  margin: 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+/* Hero styles */
+.hero {
+  background-color: #f7e81e;
+  text-align: center;
+  padding: 4rem;
+}
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: normal;
+  font-family: 'Segan', Arial, sans-serif;
+}
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  font-weight: normal;
+  font-family: 'Segan', Arial, sans-serif;
+}
+.cta {
+  background-color: #f15a29;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: 'Segan', Arial, sans-serif;
+}
+
+/* Projects styles */
+.projects {
+  padding: 4rem;
+}
+.projects h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: normal;
+  font-family: 'Segan', Arial, sans-serif;
+}
+.project {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.project img {
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 1rem;
+}
+.project h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: normal;
+  font-family: 'Segan', Arial, sans-serif;
+}
+.project p {
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: normal;
+  font-family: 'Segan', Arial, sans-serif;
+}
+.project a {
+  background-color: #f15a29;
+  color: white;
+  padding: 0.5rem
