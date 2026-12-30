@@ -1,49 +1,408 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Dreamcast-inspired portfolio website</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <header>
-      <nav>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Projects</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main>
-      <section class="hero">
-        <h1>Dreamcast-inspired portfolio website</h1>
-        <p>Showcasing my software engineering projects</p>
-        <a href="#" class="cta">View Projects</a>
-      </section>
-      <section class="projects">
-        <h2>Projects</h2>
-        <div class="project">
-          <img src="project1.png" alt="Project 1">
-          <h3>Project 1</h3>
-          <p>A brief description of project 1.</p>
-          <a href="#">View Project</a>
-        </div>
-        <div class="project">
-          <img src="project2.png" alt="Project 2">
-          <h3>Project 2</h3>
-          <p>A brief description of project 2.</p>
-          <a href="#">View Project</a>
-        </div>
-      </section>
-      <section class="contact">
-        <h2>Contact</h2>
-        <p>Feel free to reach out to me at <a href="mailto:contact@myemail.com">contact@myemail.com</a>.</p>
-      </section>
-    </main>
-    <footer>
-      <p>&copy; 2023 My Name</p>
-    </footer>
-  </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RQuitugua</title>
+<meta name="claude:search" content="RQuitugua's personal portfolio, styled as a late-1990s game console menu. It opens with a bouncing-ball startup, then a rippling blue water menu with four 3D icons: Projects, About, Resume and Contact. Works with mouse, touch, keyboard and gamepad. Also known as a retro console portfolio or dashboard-style personal site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+@font-face{font-family:Console;src:url(data:font/woff2;base64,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) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{color-scheme:dark;background:linear-gradient(#b0d0d0,#4060c0) fixed;color:#fff;font:400 17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow:hidden}
+h1,h2,h3,p,ul{margin:0}a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #ffe14a;outline-offset:3px}
+.con{font:24px/1 Console,ui-monospace,monospace;-webkit-font-smoothing:none;letter-spacing:0}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="water" aria-hidden="true"></canvas>
+<canvas id="icons" aria-hidden="true"></canvas>
+
+<style>
+header{position:fixed;z-index:3;inset:0 0 auto;height:62px;background:#b4b1b4fd; /* a hair see-through: a solid bar over the WebGL canvas makes some browsers crop its bottom edge */ color:#33353c;display:flex;align-items:center;justify-content:space-between;padding:0 max(24px,4vw)}
+header a{display:flex;align-items:center;gap:8px;text-decoration:none;min-height:44px}
+header svg{height:42px;width:auto;display:block}
+header time{white-space:nowrap;font-weight:800;font-size:17px;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+#menu a{position:absolute;z-index:2;text-decoration:none;display:flex;align-items:flex-end;justify-content:center;border-radius:28px}
+#menu span{position:absolute;display:grid;place-items:center;height:44px;padding:0 20px;border-radius:22px;border:4px solid;text-shadow:2px 2px 0 #0007;transition:filter .15s,transform .15s}
+#menu a:is(:hover,.on) span{filter:brightness(1.22) saturate(1.15);transform:scale(1.07)}
+.orange{background:#a87c68;border-color:#c9a383!important}.green{background:#46988a;border-color:#58c09c!important}.blue{background:#378cc4;border-color:#56b4dc!important}.pink{background:#b456a8;border-color:#d284cc!important}
+footer{position:fixed;z-index:3;inset:auto 0 max(8px,env(safe-area-inset-bottom));display:flex;justify-content:center;gap:clamp(8px,3vw,28px)}
+footer button{display:flex;align-items:center;gap:8px;min-height:46px;padding:0;background:none;border:0;border-radius:24px;text-shadow:2px 2px 0 #0007;transition:filter .15s,transform .15s}
+footer i{display:grid;place-items:center;width:66px;height:38px;border-radius:50%;background:radial-gradient(ellipse at 42% 22%,#8fdcd8 0,#46a6aa 38%,#2b7f88 78%,#1f626d);box-shadow:inset 0 -3px 3px #0d3f4a99,inset 0 2px 2px #d4fffb88,0 3px 0 #1b4a63,0 5px 6px #0b1f5a66}
+footer svg{width:26px;height:26px;fill:#0c1420}
+footer button:is(:hover,:focus-visible){filter:brightness(1.18);transform:scale(1.06)}
+footer button:active{transform:translateY(3px)}footer button:active i{box-shadow:inset 0 3px 4px #0d3f4acc,0 0 0 #1b4a63}
+#sound[aria-pressed=false] .waves,#sound[aria-pressed=true] .mute{display:none}
+</style>
+<header>
+  <a href="#menu" aria-label="RQuitugua, main menu"><svg id="logo" viewBox="0 0 10 2.6" role="img" aria-label="RQuitugua"></svg></a>
+  <time id="clock"></time>
+</header>
+<nav id="menu" aria-label="Main menu">
+  <a href="#projects"><span class="con orange">Projects</span></a>
+  <a href="#about"><span class="con green">About</span></a>
+  <a href="#resume"><span class="con blue">Resume</span></a>
+  <a href="#contact"><span class="con pink">Contact</span></a>
+</nav>
+
+<style>
+main{position:fixed;z-index:2;inset:62px 0 0;overflow-y:auto;padding:clamp(16px,3vw,36px) max(16px,4vw) 36px}
+main>section{max-width:1080px;margin:auto;animation:in .35s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(18px)}}
+.top{background:#4f5379ee;border-radius:14px 14px 0 0;border-bottom:4px solid #3c4064;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.top h1{font-size:48px}
+.back{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;min-height:48px;padding:0 16px 0 12px;background:#f1f1f3;color:#c4124f;border:4px solid #f2ea2c;border-radius:10px}
+.back svg{width:24px;height:24px}
+.body{background:#333863e6;border-radius:0 0 14px 14px;padding:clamp(18px,3vw,32px)}
+.body h2{font-size:22px;line-height:1.2;font-weight:800;margin-bottom:10px}
+.body p{max-width:66ch}.body p+p{margin-top:12px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px}
+#files{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-content:start}
+#files button{background:#d3d1e0;border:0;border-radius:18px 18px 26px 26px;padding:12px 12px 14px;color:#2c2e52;font-weight:600;font-size:14px;line-height:1.2;text-align:center}
+#files svg{display:block;width:100%;aspect-ratio:1;background:#b9cc62;border-radius:6px;margin-bottom:10px;padding:9%;fill:#20265a}
+#files button[aria-pressed=true]{background:#fff;box-shadow:0 0 0 4px #35b04a}
+#files button[aria-pressed=true] svg{background:#d6ec66}
+.card{background:#4b48b4;border-radius:12px;padding:24px;align-self:start;position:sticky;top:0}
+.card h2{font-size:28px;line-height:1.1}
+.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags li{background:#2f2d86;border-radius:14px;padding:3px 12px;font-size:15px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.card{position:static;padding:18px}.top{padding:14px 16px}.top h1{font-size:24px}header{padding:0 16px}header time{font-size:14px}header svg{height:34px}#files{gap:10px}#files button{padding:9px;font-size:13px}}
+.rows{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr)}.rows p{max-width:none!important;margin:0!important}
+.rows>*{padding:14px 0;border-top:2px solid #ffffff2e}.rows>:nth-child(-n+2){border-top:0;padding-top:0}
+.rows h3{font-size:17px;font-weight:800}
+.act{background:#35b04a;color:#06250d;border:0;border-radius:22px;min-height:44px;padding:0 20px;font-weight:800}.act:hover{background:#4fcb64}
+#reach>*{display:flex;align-items:center}#reach a{color:#ffe98a;overflow-wrap:anywhere;display:inline-block;padding:8px 0}.veil{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+#cv h2:not(:first-child){margin-top:34px}
+details{border-top:2px solid #ffffff2e}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:24px minmax(0,1fr) auto;column-gap:10px;padding:16px 0;align-items:baseline}summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-weight:800;font-size:22px;line-height:1;color:#ffe98a}details[open]>summary::before{content:"–"}
+summary:hover strong{text-decoration:underline}summary strong{font-size:19px;line-height:1.25}summary em{grid-column:2;grid-row:2;font-style:normal;color:#d5d8f6}summary span{font-variant-numeric:tabular-nums;font-weight:600}
+details ul{padding:0 0 20px 54px;max-width:82ch}details li{margin-top:8px}details li::marker{color:#ffe98a}
+.big{font-size:20px}
+@media(max-width:560px){summary{grid-template-columns:20px minmax(0,1fr)}summary span{grid-column:2}details ul{padding-left:36px}.rows{grid-template-columns:minmax(0,1fr)}.rows>*{border:0!important;padding:0!important}.rows>p{margin:0 0 16px!important}}
+</style>
+<main hidden>
+<section id="projects" hidden>
+  <div class="top"><h1 class="con">Projects</h1><a class="back" href="#menu"></a></div>
+  <div class="body two"><div id="files"></div><article class="card" id="detail" aria-live="polite"></article></div>
+</section>
+<section id="about" hidden>
+  <div class="top"><h1 class="con">About</h1><a class="back" href="#menu"></a></div>
+  <div class="body two">
+    <div><h2>Hi, I'm Robert.</h2>
+      <p class="big">I'm a senior endpoint engineer. I design the systems that keep an organization's computers set up, secure and out of people's way.</p></div>
+    <div><p>Most of my work has been in healthcare IT, where devices have to be easy to use and hard to misuse. I started on a help desk, moved into cloud and identity architecture, and now lead the move from older device management to Intune and Entra ID.</p>
+      <p>I like fixes that stay fixed. If a problem shows up twice, I'd rather write something that finds and repairs it than answer the same ticket again.</p>
+      <p>Off the clock I keep a retro gaming setup running across two PCs and a handheld, build Commander decks, and make things like this site.</p></div>
+  </div>
+</section>
+<section id="resume" hidden>
+  <div class="top"><h1 class="con">Resume</h1><a class="back" href="#menu"></a></div>
+  <div class="body" id="cv">
+    <h2>Work experience</h2>
+    <details open><summary><strong>Senior Endpoint Engineer</strong><em>A county healthcare district</em><span>10/2025 – Present</span></summary><ul><li>Defined and executed modern workplace architecture strategy, moving legacy SCCM workloads to a cloud-first Intune and Entra ID platform aligned with enterprise standards.</li><li>Served as architectural advisor to infrastructure, security and operations teams, making sure endpoint, identity and access strategies supported wider business and security objectives.</li><li>Designed current-state and future-state architecture for device management, identity governance and endpoint security, improving scalability and operational efficiency.</li><li>Established architecture standards and guardrails for OS lifecycle management, application deployment and security baselines.</li><li>Led the migration from CrowdStrike to Microsoft Defender for Endpoint, validating coverage, telemetry and operational readiness.</li><li>Developed automation frameworks in PowerShell and Graph for policy-driven provisioning, compliance enforcement and self-healing remediation.</li><li>Partnered with identity and security leadership to align Conditional Access, RBAC and device trust models with risk tolerance and compliance requirements.</li><li>Created, deployed and maintained role-based Horizon VDI environments.</li><li>Architected a Windows Autopilot solution for zero-touch or one-touch deployment to new employees and replacement devices.</li><li>Used AI integrated with VS Code for automation work such as Intune and Defender reporting software suites.</li></ul></details>
+    <details><summary><strong>Cloud Systems Architect</strong><em>A mental healthcare facility</em><span>12/2024 – 06/2025</span></summary><ul><li>Acted as cloud and identity architecture lead, designing secure Azure IaaS and Microsoft 365 platforms aligned with HIPAA and SOC 2 requirements.</li><li>Defined cloud architecture roadmaps spanning identity, collaboration, infrastructure, monitoring and security.</li><li>Partnered with IT leadership to evaluate products, vendor roadmaps and cloud capabilities, with recommendations on investment and platform direction.</li><li>Led hybrid Entra ID and Active Directory architecture, including migration strategy, SAML integrations, MFA design and Conditional Access enforcement.</li><li>Established governance models for Teams, SharePoint, OneDrive and Exchange.</li><li>Implemented compliance and audit automation with Power Automate and PowerShell, reducing manual oversight and improving control reliability.</li><li>Provided architectural oversight for monitoring, patching and resilience, reducing downtime and improving service health visibility.</li><li>Mentored engineers and worked across teams to turn business objectives into secure, scalable solutions.</li></ul></details>
+    <details><summary><strong>Microsoft Azure Cloud Engineer</strong><em>An accountable care organization</em><span>12/2023 – 12/2024</span></summary><ul><li>Designed and maintained enterprise cloud and identity architecture, aligning Azure infrastructure, Microsoft 365 services and security strategy.</li><li>Developed future-state models for governance, compliance and identity lifecycle management across hybrid environments.</li><li>Defined and enforced standards for access control, data protection, retention and auditability under HIPAA.</li><li>Implemented platform-level monitoring and early-warning controls across Azure and Microsoft 365.</li><li>Led automation-first initiatives, including onboarding and offboarding validation, QA security testing and continuous compliance workflows.</li><li>Worked with application, security and operations teams to identify architectural risks and design mitigations.</li><li>Provided architectural guidance during planning and blueprint sessions.</li><li>Supported limited C# development to resolve infrastructure-related defects.</li></ul></details>
+    <details><summary><strong>IT and Software Application Support Engineer</strong><em>A biotech software company</em><span>02/2023 – 08/2023</span></summary><ul><li>Automated software deployments across six biotech medical sites using PowerShell, cutting setup time by 60% and improving consistency.</li><li>Maintained SOC 2 and HIPAA compliance through ongoing work with Vanta.</li><li>Partnered with stakeholders and engineers to define requirements and build QA flows.</li><li>Led Agile development cycles in JIRA and Smartsheet, managing sprints, backlog and test automation integration.</li><li>Turned client requests into backlog items, adding checkpoints and QA improvements that strengthened product reliability.</li></ul></details>
+    <details><summary><strong>Help Desk Specialist</strong><em>A telecommunications contractor</em><span>03/2021 – 10/2021</span></summary><ul><li>Maintained the internal knowledge base with updated troubleshooting methods for faster resolution.</li><li>Provided high-quality user support, drawing on customer service experience.</li><li>Administered Google Workspace for documentation, communication and daily IT operations.</li><li>Surpassed ticket quotas, freeing time to assist peers and improve team performance.</li><li>Managed user accounts through hybrid Active Directory.</li><li>Streamlined password reset and offboarding workflows, reducing resolution time.</li></ul></details>
+    <h2>Skills</h2>
+    <div class="rows"><h3>Endpoint</h3><p>Intune, Windows Autopilot, SCCM, Microsoft Defender for Endpoint, Horizon VDI</p><h3>Identity</h3><p>Entra ID, Active Directory, Azure AD Connect, Conditional Access, SAML, MFA, RBAC</p><h3>Cloud</h3><p>Microsoft Azure, Amazon Web Services, Vultr</p><h3>Microsoft 365</h3><p>365 Admin, Exchange Admin, Teams, SharePoint, OneDrive, Office suite</p><h3>Automation</h3><p>PowerShell, Microsoft Graph, Power Automate, C#</p><h3>Delivery</h3><p>Git, GitHub, JIRA, Smartsheet, Google Workspace</p></div>
+    <h2>Education</h2>
+    <p><strong>A.S. Computer Programming</strong><br>A Florida state college</p>
+  </div>
+</section>
+<section id="contact" hidden>
+  <div class="top"><h1 class="con">Contact</h1><a class="back" href="#menu"></a></div>
+  <div class="body rows" id="reach">
+    <h3>Email</h3><p class="veil" id="mail" aria-live="polite"><button id="show-mail" class="act">Show email address</button></p>
+    <h3>LinkedIn</h3><p class="veil" id="linkedin" aria-live="polite"><button id="show-linkedin" class="act">Show LinkedIn profile</button></p>
+    <h3>GitHub</h3><p class="veil" id="github" aria-live="polite"><button id="show-github" class="act">Show GitHub profile</button></p>
+  </div>
+</section>
+</main>
+<footer class="con"><button id="sound" aria-pressed="true"><i><svg viewBox="0 0 13 13" shape-rendering="crispEdges" aria-hidden="true"><path d="M5 1h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM5 11h1v1h-1z"/><path class="waves" d="M10 1h1v1h-1zM11 2h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1zM9 5h1v1h-1zM12 5h1v1h-1zM9 6h1v1h-1zM12 6h1v1h-1zM9 7h1v1h-1zM12 7h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM11 10h1v1h-1zM10 11h1v1h-1z"/><path class="mute" d="M7 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1z"/></svg></i><span>Sound on</span></button><button id="replay" aria-label="Replay startup"><i><svg viewBox="0 0 13 13" shape-rendering="crispEdges" aria-hidden="true"><path d="M4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1z"/></svg></i><span>Replay</span></button></footer>
+
+<style>
+#boot{position:fixed;z-index:9;inset:0;background:#d9dade;color:#3b3d44;transition:opacity .9s}
+#boot.out{opacity:0;pointer-events:none}
+#boot button{position:absolute;border:0;background:none}
+#go{inset:0;width:100%;height:100%;display:grid;place-items:center}
+#go span{animation:blink 1.6s steps(1) infinite}@keyframes blink{70%{opacity:0}}
+#skip{left:50%;bottom:20px;translate:-50%;min-height:44px;padding:0 18px;border-radius:22px;font-weight:600;z-index:1}#skip:hover{background:#c9cad0}
+</style>
+<div id="boot"><canvas id="screen" aria-hidden="true"></canvas><button id="go" class="con" hidden><span>Press to start</span></button><button id="skip" hidden>Skip</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ================= water =================
+   Two wave grids over a vertical gradient. The numbers were measured from the
+   console menu: a ring wave spreading across a tilted 13x13 disc, and a slowly
+   turning cloud vortex on a 16x16 grid above it. Units match the original
+   640x480 screen and 60 frames a second. */
+{
+const cv = $('#water'), gl = cv.getContext('webgl', {alpha: false, antialias: true});
+if (gl) {
+const project = `uniform vec4 V;
+vec4 project(vec3 p){ return vec4(p.x*4000./320.*V.x, p.y*4000./240., 0., -p.z); }`;
+const water = `attribute vec2 a; uniform float t; varying vec2 uv; varying float al; ${project}
+void main(){
+  uv=a; vec2 q=a-.5; float r=length(q*70.3125);
+  float h=.78123*cos(.245429*r-.011980*t+.9553);
+  vec3 p=vec3(q.x*70.3125, 74.266+q.y*13.7173, -373.366-q.y*68.961)+vec3(0.,.980785,.195088)*(h-88.4661);
+  al=clamp((149.7+63.3*h-4.368*r)/255.,0.,1.); gl_Position=project(p);
+}`;
+const sky = `attribute vec2 a; uniform float t; varying vec2 uv; varying float al; ${project}
+void main(){
+  uv=a; vec2 q=a-.5; float g=length(q), r=max(13.,79.*g), w=atan(q.y,q.x)-1.12+.155/g+.00155*t, z=128.+2.65/g;
+  vec3 p=vec3(0.,-109.172,-351.347)+z*vec3(0.,.95496,-.29673)+r*cos(w)*vec3(1.,0.,0.)+r*sin(w)*vec3(0.,-.29673,-.95496);
+  float k=r>20.?(r-20.)/17.5:(20.-r)/8.5; al=g<.13?0.:clamp(60.*(1.-k*k)/255.,0.,1.); gl_Position=project(p);
+}`;
+const cloud = `precision mediump float; varying vec2 uv; varying float al; uniform sampler2D s; void main(){ gl_FragColor=vec4(texture2D(s,uv).rgb,al); }`;
+const gradV = `attribute vec2 a; varying float y; void main(){ y=a.y; gl_Position=vec4(a.x*2.-1.,1.-a.y*2.,0.,1.); }`;
+const gradF = `precision mediump float; varying float y; void main(){ gl_FragColor=vec4(mix(vec3(176.,208.,208.),vec3(64.,96.,192.),y)/255.,1.); }`;
+function prog(v, f) { const p = gl.createProgram(); [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]].forEach(([k, s]) => { const o = gl.createShader(k); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(o)); gl.attachShader(p, o); }); gl.bindAttribLocation(p, 0, 'a'); gl.linkProgram(p); return p; }
+function grid(n) { const v = [], c = (x, y) => v.push(x / n, y / n); for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { c(x,y); c(x+1,y); c(x,y+1); c(x,y+1); c(x+1,y); c(x+1,y+1); }
+  const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(v), gl.STATIC_DRAW); return [b, v.length / 2]; }
+const layers = [[prog(gradV, gradF), grid(1)], [prog(water, cloud), grid(12)], [prog(sky, cloud), grid(15)]];
+
+/* cloud texture, generated: warped noise, then recoloured by rank into deep blue, sky blue and white */
+const N = 128, val = new Float32Array(N * N), perm = []; let seed = 41; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+for (let i = 0; i < 4096; i++) perm.push(rnd());
+const at = (x, y) => perm[((x & 63) + (y & 63) * 64)], sm = u => u * u * (3 - 2 * u);
+const noise = (x, y) => { const i = Math.floor(x), j = Math.floor(y), u = sm(x - i), v = sm(y - j); return (at(i,j)*(1-u)+at(i+1,j)*u)*(1-v)+(at(i,j+1)*(1-u)+at(i+1,j+1)*u)*v; };
+const fbm = (x, y) => { let s = 0, a = .5; for (let o = 0; o < 5; o++) { s += a * noise(x, y); x = x * 2.03 + 7; y = y * 2.03 + 3; a *= .55; } return s; };
+for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { const u = x / N * 5, v = y / N * 5, wx = fbm(u + 20, v), wy = fbm(u, v + 31), r = Math.hypot(x / N - .5, y / N - .5); val[y * N + x] = fbm(u + 2.6 * wx, v + 2.6 * wy) + .34 * Math.exp(-Math.pow((r - .27) / .13, 2)) - .1 * r; }
+const rank = [...val.keys()].sort((a, b) => val[a] - val[b]), px = new Uint8Array(N * N * 4), ramp = [[0,[0,49,170]],[.1,[0,85,204]],[.25,[36,119,228]],[.5,[102,170,255]],[.75,[157,217,255]],[.9,[204,238,255]],[1,[240,255,255]]];
+rank.forEach((k, i) => { const q = i / (N * N - 1), j = Math.max(1, ramp.findIndex(e => e[0] >= q)), [a, A] = ramp[j-1], [b, B] = ramp[j], u = (q - a) / (b - a); for (let c = 0; c < 3; c++) px[k*4+c] = A[c] + (B[c] - A[c]) * u; px[k*4+3] = 255; });
+gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, N, N, 0, gl.RGBA, gl.UNSIGNED_BYTE, px); gl.generateMipmap(gl.TEXTURE_2D);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.enableVertexAttribArray(0);
+const draw = ms => {
+  const d = Math.min(devicePixelRatio || 1, 2), w = Math.round(innerWidth * d), h = Math.round(innerHeight * d);
+  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } gl.viewport(0, 0, w, h);
+  const wide = Math.max(1, 1 / (w / h / (4 / 3)) * .62); // the scene fills wide windows; tall ones crop the sides
+  layers.forEach(([p, [b, n]], i) => { gl.useProgram(p); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl[i ? 'enable' : 'disable'](gl.BLEND);
+    if (i) { gl.uniform1f(gl.getUniformLocation(p, 't'), ms * .06 + 600); gl.uniform4f(gl.getUniformLocation(p, 'V'), wide, 0, 0, 0); } gl.drawArrays(gl.TRIANGLES, 0, n); });
+  if (!calm) requestAnimationFrame(draw);
+};
+draw(0); if (calm) addEventListener('resize', () => draw(0));
+}}
+
+/* ================= sound, all generated ================= */
+let ac = null, out = null, on = true; try { on = localStorage.getItem('sound') !== 'off'; } catch {}
+const SCALE = [392, 440, 523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66];
+function note(bus, t, hz, dur, vol, type = 'sine', slide = 1) {
+  const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.setValueAtTime(hz * slide, t); o.frequency.exponentialRampToValueAtTime(hz, t + .06);
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + Math.min(.4, dur * .06)); g.gain.exponentialRampToValueAtTime(.0005, t + dur); o.connect(g).connect(bus); o.start(t); o.stop(t + dur + .05);
+}
+const wake = () => { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state !== 'running') ac.resume().catch(() => {}); } catch {} };
+/* menu sounds: original notes, voiced the way late-90s console sound chips worked:
+   a tiny looped waveform, a resonant filter closing over it, and echoes thrown left and right */
+let wave = null;
+function chip(bus, t, hz, dur, vol, pan, bright) {
+  wave = wave || bus.context.createPeriodicWave(new Float32Array(9), new Float32Array([0, 1, .42, .3, .12, .16, .05, .07, .03]));
+  const x = bus.context, f = x.createBiquadFilter(), g = x.createGain(), p = x.createStereoPanner ? x.createStereoPanner() : x.createGain(); if (p.pan) p.pan.value = pan;
+  f.type = 'lowpass'; f.Q.value = 7; f.frequency.setValueAtTime(bright, t); f.frequency.exponentialRampToValueAtTime(Math.max(260, hz * .9), t + dur * .7);
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .004); g.gain.exponentialRampToValueAtTime(.0004, t + dur);
+  [-4, 4].forEach(c => { const o = x.createOscillator(); o.setPeriodicWave(wave); o.frequency.value = hz; o.detune.value = c; o.connect(f); o.start(t); o.stop(t + dur + .03); });
+  f.connect(g).connect(p).connect(bus);
+}
+const TUNES = { // [note, start, length, loudness, brightness]
+  move: [[659.26, 0, .2, .05, 3200], [987.77, .028, .24, .036, 3600]],
+  open: [[293.66, 0, .7, .042, 2600], [440, .045, .7, .04, 3000], [659.26, .09, .75, .038, 3600], [739.99, .135, .85, .036, 4200]],
+  back: [[659.26, 0, .32, .042, 2800], [440, .07, .45, .046, 1900]],
+};
+const sfx = (bus, kind, t) => [[0, 0, 1], [.115, -.75, .4], [.23, .75, .22]].slice(0, kind === 'move' ? 2 : 3).forEach(([d, pan, v]) => TUNES[kind].forEach(([hz, s, len, vol, b]) => chip(bus, t + d + s, hz, len, vol * v, pan, b * (1 - d))));
+function blip(kind) { if (on && ac && ac.state === 'running') sfx(ac.destination, kind, ac.currentTime + .01); }
+const label = () => { $('#sound span').textContent = on ? 'Sound on' : 'Sound off'; $('#sound').setAttribute('aria-pressed', on); }; label();
+$('#sound').onclick = () => { on = !on; label(); try { localStorage.setItem('sound', on ? 'on' : 'off'); } catch {} if (on) { wake(); blip('open'); } };
+addEventListener('pointerdown', () => on && wake(), true); addEventListener('keydown', () => on && wake(), true);
+
+/* ================= startup ================= */
+const NAME = 'RQuitugua', INK = '#3b3d44', MARK = '#c4124f', PAPER = ['#f1f1f3', '#cfd0d6'], FPS = 60, END = 360;
+const HIT = [73, 106, 132, 154, 174, 190, 204, 216, 228], UP = [106, 132, 154, 174, 190, 204, 216, 228, 236];
+const WOB = [[80,52,.5], [122,32,.36], [154,20,.36], [174,16,.38], [190,14,.38], [204,12,.38], [216,12,.3], [228,8,.24], [236,12,.26]];
+const APEX = [1.65, 1.15, .72, .38, .14, .12, -.02, -.1], LEAP = 264, DRAW = 298, DONE = 358;
+/* lettering: Federo by Cyreal, SIL Open Font License */
+const GLYPHS = {"R": {"w": 1336, "d": "M655 1487Q782 1487 874 1464Q967 1442 1032 1405Q1096 1368 1136 1320Q1175 1272 1196 1221Q1218 1170 1226 1120Q1233 1069 1233 1026Q1233 971 1216 903Q1198 835 1152 771Q1107 707 1028 656Q949 604 827 582L1257 0H989L569 567H407V0H188V1487ZM407 1389V666H532Q639 666 726 686Q812 705 874 748Q935 792 968 862Q1001 931 1001 1030Q1001 1142 961 1212Q921 1283 856 1322Q790 1361 706 1375Q622 1389 534 1389Z"}, "Q": {"w": 1740, "d": "M872 -29Q762 -29 660 -1Q559 27 470 78Q382 128 310 199Q237 270 185 356Q133 443 104 542Q76 642 76 750Q76 856 104 955Q133 1054 185 1140Q237 1226 310 1297Q382 1368 470 1418Q559 1468 660 1496Q762 1524 872 1524Q981 1524 1082 1496Q1183 1469 1271 1418Q1359 1368 1432 1297Q1504 1226 1556 1140Q1607 1054 1636 955Q1664 856 1664 750Q1664 643 1636 544Q1608 446 1557 360Q1506 274 1435 203Q1364 132 1277 81V79Q1332 74 1384 57Q1437 40 1490 16Q1543 -8 1597 -36Q1651 -64 1710 -92Q1744 -108 1774 -112Q1803 -117 1826 -117Q1852 -117 1873 -112Q1894 -106 1925 -92L1955 -150Q1934 -171 1909 -190Q1884 -210 1852 -225Q1820 -240 1780 -249Q1739 -258 1687 -258Q1630 -258 1570 -235Q1511 -212 1450 -178Q1389 -145 1326 -108Q1262 -70 1196 -41Q1167 -28 1126 -22Q1084 -15 1041 -11Q999 -19 958 -24Q917 -29 872 -29ZM872 68Q1008 68 1112 121Q1217 174 1288 266Q1359 358 1396 482Q1432 607 1432 750Q1432 892 1396 1016Q1360 1140 1290 1231Q1219 1322 1114 1374Q1009 1427 872 1427Q733 1427 628 1374Q524 1322 454 1231Q383 1140 348 1016Q312 892 312 750Q312 607 348 482Q384 358 454 266Q525 174 630 121Q735 68 872 68Z"}, "u": {"w": 1042, "d": "M706 78Q641 50 587 32Q533 13 486 2Q440 -9 399 -14Q358 -18 321 -18Q227 -18 178 30Q128 79 128 188V942H331V219Q331 196 336 174Q340 151 352 133Q363 115 383 104Q403 92 435 92Q486 92 554 104Q621 117 706 156V942H908V0H706Z"}, "i": {"w": 471, "d": "M337 0H134V942H337ZM337 1100H134V1219H337Z"}, "t": {"w": 548, "d": "M504 852H369V0H177V852H47V942H177V1249L369 1307V942H504Z"}, "g": {"w": 1139, "d": "M673 0Q554 0 464 19Q373 38 306 72Q240 107 196 154Q151 201 124 258Q97 314 86 377Q75 440 75 506Q75 604 104 688Q134 771 194 832Q255 892 348 926Q440 961 567 961Q617 961 680 944Q744 927 802 893V942H1005V-199Q1005 -237 986 -273Q966 -309 923 -336Q880 -364 812 -380Q745 -397 649 -397Q582 -397 531 -394Q480 -391 436 -384Q392 -378 349 -368Q306 -357 255 -342L282 -262Q349 -284 416 -294Q484 -303 567 -303Q690 -303 746 -260Q802 -218 802 -141V0ZM278 508Q278 474 282 430Q287 385 301 338Q315 290 342 244Q368 199 412 162Q455 126 520 104Q584 82 673 82H802V819Q754 848 702 862Q650 877 587 877Q513 877 456 846Q398 816 358 765Q319 714 298 648Q278 581 278 508Z"}, "a": {"w": 1007, "d": "M461 874Q413 874 378 871Q342 868 313 863Q284 858 259 852Q234 845 209 838L185 903Q269 934 360 948Q452 961 534 961Q639 961 706 950Q774 939 812 914Q850 888 864 846Q879 803 879 739V0H551Q417 0 322 28Q228 56 168 104Q108 151 80 212Q52 274 52 342Q52 426 78 490Q105 554 155 598Q205 641 277 664Q349 686 441 686Q491 686 554 669Q618 652 676 618V743Q676 766 671 790Q666 813 645 832Q624 850 580 862Q537 874 461 874ZM676 82V545Q628 574 576 588Q524 602 461 602Q411 602 372 584Q334 566 308 533Q282 500 268 454Q255 408 255 352Q255 336 256 310Q258 284 266 254Q275 224 292 194Q310 163 342 138Q374 113 423 98Q472 82 543 82Z"}};
+const total = [...NAME].reduce((s, c) => s + GLYPHS[c].w, 0), K = 9.9 / total, BASE = -1.72, FLOOR = -2.2, LAND = -1.9;
+let pen = -9.9 / 2;
+const letters = [...NAME].map(c => { const g = GLYPHS[c], l = {path: new Path2D(g.d), d: g.d, x: pen, mid: pen + g.w * K / 2}; pen += g.w * K; return l; });
+const CX = 0, CY = 2.75, R = 2.05, W = .4, SWEEP = 2.6 * 2 * Math.PI, A1 = -Math.PI / 4, mark = [];
+for (let i = 0; i <= 600; i++) { const a = i / 600 * SWEEP, left = SWEEP - a, v = Math.min(1, a / (SWEEP - 2 * Math.PI)), r = R * (1.3 * v - .3 * Math.pow(v, 13 / 3)); mark.push([CX + r * Math.cos(A1 - left), CY + r * Math.sin(A1 - left)]); }
+for (let i = 1; i <= 40; i++) { const r = R + i / 40; mark.push([CX + r * Math.cos(A1), CY + r * Math.sin(A1)]); }
+const len = [0]; for (let i = 1; i < mark.length; i++) len.push(len[i-1] + Math.hypot(mark[i][0]-mark[i-1][0], mark[i][1]-mark[i-1][1]));
+const LEN = len[len.length-1];
+$('#logo').innerHTML = `<g transform="translate(1.25 1.15) scale(.42 -.42) translate(0 ${-CY})"><path d="M${mark.filter((_, i) => i % 6 === 0 || i > 600).map(p => p.map(v => v.toFixed(2)).join()).join('L')}" fill="none" stroke="${MARK}" stroke-width=".46" stroke-linecap="round"/></g><g transform="translate(6.25 2) scale(.71 -.71)" fill="#33353c">${letters.map(l => `<path transform="translate(${l.x} 0) scale(${K})" d="${l.d}"/>`).join('')}</g>`;
+function tip(d) { let i = len.findIndex(v => v >= d); if (i < 1) return [i < 0 ? mark.length-1 : 0, i < 0 ? mark[mark.length-1] : mark[0]]; const u = (d - len[i-1]) / (len[i] - len[i-1]); return [i, [0,1].map(k => mark[i-1][k] + (mark[i][k] - mark[i-1][k]) * u)]; }
+const drawn = f => f < DRAW ? 0 : LEN * Math.pow(Math.min(1, (f - DRAW) / (DONE - DRAW)), 1.35);
+const mix = (a, b, u) => a + (b - a) * u, ease = u => (1 - Math.cos(Math.PI * Math.max(0, Math.min(1, u)))) / 2;
+function ball(f) {
+  if (f < HIT[0]) { const u = f / HIT[0]; return [mix(-13, letters[0].mid, 1 - Math.pow(1 - u, 1.7)), mix(9.46, LAND, Math.pow(u, 2.2))]; }
+  for (let i = 0; i < 8; i++) if (f < HIT[i+1]) { const u = (f - HIT[i]) / (HIT[i+1] - HIT[i]); return [mix(letters[i].mid, letters[i+1].mid, u), LAND + (APEX[i] - LAND) * 4 * u * (1 - u)]; }
+  if (f < DRAW) { const u = (f - HIT[8]) / (DRAW - HIT[8]), x = mix(letters[8].mid, mark[0][0], ease(u) * .6 + u * .4);
+    return [x, f < LEAP ? 6.2 - (6.2 - LAND) * Math.pow((LEAP - f) / (LEAP - HIT[8]), 2) : 6.2 - (6.2 - mark[0][1]) * Math.pow((f - LEAP) / (DRAW - LEAP), 2)]; }
+  return tip(drawn(f))[1];
+}
+const cv = $('#screen'), c = cv.getContext('2d'); let U = 1, OX = 0, OY = 0, dpr = 1, frame = 0;
+function resize() { dpr = Math.min(devicePixelRatio || 1, 2); const w = innerWidth, h = innerHeight; cv.width = w * dpr; cv.height = h * dpr; U = Math.min(w / 11.4, (h - 60) / 10.2); OX = w / 2; OY = (h - 60) / 2 + 1.75 * U; paint(); }
+function disc(x, y, r, sq) { c.save(); c.translate(x, y); c.scale(1 + sq * .16, 1 - sq * .2); const g = c.createRadialGradient(-r*.35, r*.4, r*.05, 0, 0, r); g.addColorStop(0, '#ff9dbb'); g.addColorStop(.35, '#e22a68'); g.addColorStop(1, '#8f0a37'); c.fillStyle = g; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill(); c.restore(); }
+function paint() {
+  const f = Math.min(frame, END), w = cv.width / dpr, h = cv.height / dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const bg = c.createRadialGradient(w/2, h*.42, 0, w/2, h*.42, Math.max(w, h) * .75); bg.addColorStop(0, PAPER[0]); bg.addColorStop(1, PAPER[1]); c.fillStyle = bg; c.fillRect(0, 0, w, h);
+  c.translate(OX, OY); c.scale(U, -U); c.save(); c.beginPath(); c.rect(-40, FLOOR, 80, 40); c.clip(); c.fillStyle = INK;
+  letters.forEach((l, i) => { if (f <= HIT[i]) return; const [s, d, p] = WOB[i], u = (f - s) / d, k = u > 0 && u < 1 ? 1 + p * Math.sin(2 * Math.PI * Math.pow(u, .85)) * (1 - .45 * u) : 1;
+    c.save(); c.translate(l.x, FLOOR + (BASE - FLOOR) * k - 2.15 * (1 - ease((f - HIT[i]) / (UP[i] - HIT[i])))); c.scale(K, K * k); c.fill(l.path); c.restore(); });
+  c.restore(); const d = drawn(f);
+  if (d > 0) { const [i, p] = tip(d); c.strokeStyle = MARK; c.lineWidth = W; c.lineCap = c.lineJoin = 'round'; c.beginPath(); c.moveTo(...mark[0]); for (let j = 1; j < i; j++) c.lineTo(...mark[j]); c.lineTo(...p); c.stroke(); }
+  if (f > 0 && f < END) { const [x, y] = ball(f), near = Math.min(...HIT.map(h => Math.abs(f - h))), sq = f < 240 ? Math.max(0, 1 - near / 3) : 0, r = f > DONE - 8 ? mix(.36, W / 2, Math.min(1, (f - DONE + 8) / 8)) : .36;
+    if (f < 250) { const q = Math.max(0, 1 - (y - LAND) / 3.2); c.fillStyle = `rgba(40,42,52,${.22 * q})`; c.beginPath(); c.ellipse(x, FLOOR + .02, .55 - .2 * q, .07, 0, 0, 7); c.fill(); } disc(x, y, r, sq); }
+}
+function silence() { if (out) { out.gain.cancelScheduledValues(ac.currentTime); out.gain.setTargetAtTime(0, ac.currentTime, .04); out = null; } }
+function score() {
+  silence(); if (!on || !ac) return; out = ac.createGain(); out.gain.value = .5; out.connect(ac.destination);
+  const go = (f, ...a) => note(out, ac.currentTime + .03 + f / FPS, ...a);
+  HIT.forEach((h, i) => { go(h, SCALE[i], .9, .28, 'sine', 1.5); go(h, SCALE[i] * 3, .25, .05); go(h, 98, .16, .3, 'sine', 1.8); });
+  [196, 293.66, 392].forEach(z => go(30, z / 2, 5, .07, 'triangle')); for (let i = 0; i < 20; i++) go(DRAW + i * 3, SCALE[i % 5] * (i > 9 ? 2 : 1), .35, .06);
+  [130.81, 261.63, 392, 587.33, 659.25, 987.77].forEach((z, i) => go(DONE + i, z, 3.6, .13, i ? 'sine' : 'triangle'));
+}
+const bootEl = $('#boot'), under = $$('header,#menu,main,footer'); let booting = false, start = 0, raf = 0, hold = 0;
+const lock = v => under.forEach(e => e.inert = v);
+function close() { if (!booting) return; booting = false; cancelAnimationFrame(raf); clearTimeout(hold); bootEl.classList.add('out'); lock(false); $('#skip').hidden = true; setTimeout(() => { if (!booting) bootEl.hidden = true; }, 950); }
+function tick(now) { frame = Math.max(0, (now - start) / 1000 * FPS); paint(); if (frame >= END) hold = setTimeout(close, 1100); else raf = requestAnimationFrame(tick); }
+function boot() { booting = true; lock(true); clearTimeout(hold); cancelAnimationFrame(raf); bootEl.hidden = false; bootEl.classList.remove('out'); $('#go').hidden = true; $('#skip').hidden = false; frame = 0; resize(); start = performance.now(); raf = requestAnimationFrame(tick); score(); }
+$('#skip').onclick = () => { silence(); close(); };
+$('#replay').onclick = () => { location.hash = 'menu'; boot(); };
+$('#go').onclick = async () => { wake(); try { await Promise.race([ac.resume(), new Promise(r => setTimeout(r, 300))]); } catch {} boot(); };
+addEventListener('resize', () => { if (!bootEl.hidden) resize(); });
+
+/* ================= the four icons ================= */
+const links = $$('#menu a'); let sel = 0, showing = 'menu', k = 1, spots = [];
+const WIDE = {w: 640, h: 480, i: [[208,150],[417,150],[178,332],[410,330]], l: [[268,226],[484,226],[262,392],[486,392]]};
+const TALL = {w: 400, h: 640, i: [[112,190],[292,190],[112,408],[292,408]], l: [[118,282],[292,282],[112,500],[292,500]]};
+function place() {
+  const w = innerWidth, h = innerHeight, S = w / h < .85 ? TALL : WIDE; k = Math.min(w / S.w, h / S.h); const ox = (w - S.w * k) / 2, oy = (h - S.h * k) / 2, z = Math.max(.72, Math.min(1.5, k));
+  spots = S.i.map(([x, y]) => [ox + x * k, oy + y * k]);
+  links.forEach((a, i) => { const [ix, iy] = spots[i], lx = ox + S.l[i][0] * k, ly = oy + S.l[i][1] * k, s = a.firstElementChild, hw = 62 * k;
+    a.style.cssText = `left:${ix - hw}px;top:${iy - 60 * k}px;width:${Math.max(hw * 2, lx - ix + hw + 55 * z)}px;height:${ly - iy + 60 * k + 24 * z}px`;
+    s.style.cssText = `left:${lx - ix + hw}px;top:${ly - iy + 60 * k}px;translate:-50% -50%;zoom:${z}`; s.style.left = (lx - ix + hw) / z + 'px'; s.style.top = (ly - iy + 60 * k) / z + 'px'; });
+}
+const pick = (i, quiet) => { if (i !== sel && !quiet) blip('move'); sel = i; links.forEach((a, j) => a.classList.toggle('on', j === i)); };
+links.forEach((a, i) => { a.onpointerenter = () => pick(i); a.onfocus = () => pick(i); });
+let resizeIcons = () => {};
+if (window.THREE) try {
+  const T = THREE, ren = new T.WebGLRenderer({canvas: $('#icons'), alpha: true, antialias: true}), scene = new T.Scene(), cam = new T.OrthographicCamera(0, 1, 0, -1, -2000, 2000);
+  ren.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); scene.add(new T.AmbientLight(0xc4c8e0, .72)); const sun = new T.DirectionalLight(0xffffff, .62); sun.position.set(-.5, .8, 1); scene.add(sun);
+  const M = (col, o) => new T.MeshPhongMaterial(Object.assign({color: col, shininess: 28, specular: 0x333340}, o));
+  const add = (g, geo, col, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) => { const m = new T.Mesh(geo, col.isMaterial ? col : M(col)); m.position.set(x, y, z); m.rotation.set(rx, ry, rz); g.add(m); return m; };
+  const rr = (w, h, r) => { const s = new T.Shape(), x = -w/2, y = -h/2; s.moveTo(x+r, y); s.lineTo(x+w-r, y); s.quadraticCurveTo(x+w, y, x+w, y+r); s.lineTo(x+w, y+h-r); s.quadraticCurveTo(x+w, y+h, x+w-r, y+h); s.lineTo(x+r, y+h); s.quadraticCurveTo(x, y+h, x, y+h-r); s.lineTo(x, y+r); s.quadraticCurveTo(x, y, x+r, y); return s; };
+  const slab = (s, d, b = .12) => { const g = new T.ExtrudeGeometry(s, {depth: d, bevelEnabled: b > 0, bevelSize: b, bevelThickness: b, bevelSegments: 2, curveSegments: 10}); g.translate(0, 0, -d / 2); return g; };
+  const box = (w, h, d, r = .2, b = .1) => slab(rr(w - 2*b, h - 2*b, r), d - 2*b, b), cyl = (a, b, h, n = 20) => new T.CylinderGeometry(a, b, h, n);
+  // Projects: a desktop computer
+  const pc = new T.Group();
+  add(pc, box(5.6, 4.4, 1.6, .5, .2), 0xdedbe8, 0, .9, .3); add(pc, box(4.2, 3.4, 1.6, .4, .2), 0xc2bfd2, 0, .9, -.8);
+  add(pc, box(4.5, 3.3, .2, .35, .05), 0x3f4560, 0, 1.05, 1.1); add(pc, box(4.1, 2.9, .2, .25, .04), M(0x2f7f78, {emissive: 0x0d3a38}), 0, 1.05, 1.17);
+  [[-.9,1.95,1.7],[-.55,1.45,2.4],[-.75,.95,2],[-1.2,.45,1.1]].forEach(([x, y, w]) => add(pc, box(w, .22, .1, .05, .02), M(0xb8f0c8, {emissive: 0x3a7a55}), x, y, 1.3));
+  add(pc, new T.SphereGeometry(.13, 10, 8), 0x46c35a, 2.2, -.98, 1.12); add(pc, box(2.2, .6, 1.2, .1, .08), 0xb4b1c6, 0, -1.6, .1);
+  const kb = new T.Group(); add(kb, box(6, .5, 2, .15, .1), 0xdedbe8); const keys = [0x9b98b4, 0x9b98b4, 0xe05a3c, 0x9b98b4, 0xf0c23a, 0x9b98b4, 0x4a7fe0, 0x9b98b4];
+  for (let r = 0; r < 3; r++) keys.forEach((q, i) => add(kb, box(.52, .22, .44, .06, .04), r === 1 ? q : 0xaaa7c0, -2.35 + i * .67, .32, -.6 + r * .56)); kb.position.set(0, -2.4, 1.5); kb.rotation.x = .5; pc.add(kb);
+  // About: an ID badge
+  const id = new T.Group(); add(id, box(4.1, 5.2, .35, .5, .1), 0xf0eefa, 0, -.7, 0); add(id, box(4.1, 1.35, .38, .4, .1), 0x46a88c, 0, 1.22, .03); add(id, box(1.3, .3, .5, .14, .03), 0x2f3354, 0, 1.45, .06);
+  add(id, box(2.5, 2.3, .1, .2, .03), 0xbcd8f4, 0, -.75, .2); add(id, new T.SphereGeometry(.56, 18, 14), 0xe9a878, 0, -.42, .3).scale.z = .4; add(id, new T.SphereGeometry(.6, 18, 10, 0, 6.3, 0, 1.45), 0x4a2f28, 0, -.36, .28).scale.z = .48;
+  const sh = new T.Shape(); sh.absarc(0, 0, 1, 0, Math.PI); add(id, slab(sh, .16, .03), 0x7a5fd0, 0, -1.86, .32); add(id, box(2.7, .24, .1, .08, .02), 0x8c8aa6, 0, -2.35, .2); add(id, box(1.8, .2, .1, .08, .02), 0xc0bed2, 0, -2.78, .2);
+  add(id, box(.7, .8, .3, .12, .06), 0xf0c23a, 0, 2.2, .1); [-1, 1].forEach(s => add(id, box(.5, 2.1, .12, .05, .03), 0x7a5fd0, s * .5, 3.2, -.05, 0, 0, -s * .42));
+  // Resume: a clipboard and pencil
+  const cb = new T.Group(); add(cb, box(4.7, 6, .4, .4, .12), 0xc9762e, 0, -.2, 0); add(cb, box(4, 5.1, .1, .06, .02), 0xfaf9ff, 0, -.4, .27); add(cb, box(2, .8, .5, .2, .08), 0xa9acc4, 0, 2.6, .25); add(cb, new T.TorusGeometry(.42, .14, 8, 18), 0x8e91ac, 0, 3.05, .25);
+  add(cb, box(1.1, 1.2, .1, .08, .02), 0x56b4dc, -1.1, 1.05, .36); [[.75,1.4,1.7],[.75,1,1.7],[.45,.6,1.1],[0,-.2,3.3],[0,-.7,3.3],[-.3,-1.2,2.7],[0,-1.9,3.3],[-.5,-2.4,2.3]].forEach(([x, y, w]) => add(cb, box(w, .2, .08, .06, .015), 0x7e82a4, x, y, .36));
+  const pn = new T.Group(); add(pn, cyl(.27, .27, 3.2, 6), M(0xf2c330, {flatShading: true})); add(pn, cyl(.28, .28, .3, 12), 0xb8bacb, 0, 1.75); add(pn, cyl(.26, .26, .35, 12), 0xe86a86, 0, 2.05); add(pn, cyl(.27, .06, .6, 6), M(0xf0d3a8, {flatShading: true}), 0, -1.9); add(pn, cyl(.09, .01, .2, 6), 0x33353c, 0, -2.18); pn.position.set(1.9, -1.4, .75); pn.rotation.z = -.5; cb.add(pn);
+  // Contact: a mailbox
+  const mb = new T.Group(), arch = new T.Shape(); arch.moveTo(-1.5, -1.4); arch.lineTo(1.5, -1.4); arch.lineTo(1.5, .4); arch.absarc(0, .4, 1.5, 0, Math.PI); arch.lineTo(-1.5, -1.4);
+  const bx = new T.Group(); add(bx, slab(arch, 4.6, .12), 0xd23a34); const lid = new T.Shape(); lid.moveTo(-1.2, -1.15); lid.lineTo(1.2, -1.15); lid.lineTo(1.2, .4); lid.absarc(0, .4, 1.2, 0, Math.PI); lid.lineTo(-1.2, -1.15); add(bx, slab(lid, .12, .05), 0xe9605a, 0, 0, 2.45);
+  add(bx, box(1.5, .28, .3, .1, .05), 0x8f1f22, 0, .55, 2.6); add(bx, box(.7, .22, .35, .08, .04), 0xf0c23a, 0, -.45, 2.62);
+  add(bx, box(.16, 2, .34, .04, .03), 0xf0c23a, 1.72, 1.4, .3); add(bx, box(.16, .8, 1.1, .06, .03), 0xf0c23a, 1.72, 2.2, -.05); add(bx, cyl(.26, .26, .3, 14), 0xb88a18, 1.66, .5, .3, 0, 0, Math.PI / 2);
+  bx.rotation.y = -.72; bx.position.y = .9; mb.add(bx); add(mb, box(.8, 2.6, .8, .06, .06), 0xb98a5c, 0, -2, 0); add(mb, cyl(1.5, 1.7, .4, 18), 0x5fae52, 0, -3.3, 0);
+  const icons = [pc, id, cb, mb], rest = [[.22, -.3, 0], [.06, .22, 0], [.1, -.3, .06], [.2, 0, 0]], size = [17, 15.4, 17, 16.6];
+  icons.forEach(g => { g.rotation.order = 'YXZ'; scene.add(g); });
+  resizeIcons = () => { ren.setSize(innerWidth, innerHeight, false); cam.right = innerWidth; cam.bottom = -innerHeight; cam.updateProjectionMatrix(); icons.forEach((g, i) => { g.position.set(spots[i][0], -spots[i][1], 0); }); };
+  const amt = [0, 0, 0, 0]; let last = 0, phase = 0;
+  const spin = ms => { const dt = Math.min(.05, (ms - last) / 1000); last = ms; phase += dt;
+    if (showing === 'menu') { icons.forEach((g, i) => { amt[i] += ((i === sel ? 1 : 0) - amt[i]) * Math.min(1, dt * 7); const a = calm ? 0 : amt[i], p = phase * Math.PI, [x, y, z] = rest[i]; g.rotation.set(x + .1 * a * Math.cos(p), y + .5 * a * Math.sin(p), z - .2 * a * Math.sin(p)); g.scale.setScalar(size[i] * k * (1 + .06 * amt[i])); }); ren.render(scene, cam); }
+    requestAnimationFrame(spin); };
+  requestAnimationFrame(spin);
+} catch (e) { console.warn('3D icons unavailable', e.message); }
+addEventListener('resize', () => { place(); resizeIcons(); }); place(); resizeIcons(); pick(0, true);
+
+/* ================= projects ================= */
+const ART = {
+ touch: ['############','#..........#','#.########.#','#.#......#.#','#.#.#..#.#.#','#.#..##..#.#','#.#......#.#','#.########.#','#..........#','############','....####....','..########..'],
+ scan: ['............','###......###','#..........#','..#.##.#.#..','..#.##.#.#..','..#.##.#.#..','############','..#.##.#.#..','..#.##.#.#..','#..........#','###......###','............'],
+ report: ['############','#..........#','#.......##.#','#.......##.#','#....##.##.#','#....##.##.#','#.##.##.##.#','#.##.##.##.#','#..........#','############','....####....','..########..'],
+ shield: ['.....##.....','..########..','.##########.','.####..####.','.###.##.###.','.###.##.###.','.##......##.','.##......##.','.###....###.','..########..','...######...','.....##.....'],
+ pad: ['............','............','..########..','.##########.','###.####.###','##...##.####','###.####.###','############','############','###......###','.#........#.','............'],
+ site: ['..######....','.#......#...','#..####..#..','#.#....#.#..','#.#.##.#.#..','#.#.#..#.#..','#.#..##..#..','#..#....#...','.#..#######.','..######.##.','..........##','............'],
+};
+const WORK = [
+ ['touch', 'One-touch Autopilot', 'I rebuilt an organization\'s Windows Autopilot program so a new PC takes one touch to deploy. It supports a hybrid environment, where machines answer to both on-premises Active Directory and the cloud, and it works across different job sites.', ['Windows Autopilot', 'Intune', 'Entra ID', 'Hybrid join']],
+ ['scan', 'Barcode domain join', 'A tool I built that joins a new PC to the domain with a barcode scanner. Scan, and the join happens automatically, with no walking through the steps by hand on every machine.', ['Active Directory', 'Barcode scanning', 'Automation']],
+ ['report', 'Reverse Intune', 'Intune\'s own reports only go so far. I built a reverse Intune tool that gives IT professionals more detailed reporting on the devices they manage.', ['Intune', 'Reporting']],
+ ['shield', 'Intune from scratch', 'I stood up a complete Intune environment for a private investigation agency, starting from nothing. It includes data loss prevention and information security policies to protect sensitive information.', ['Intune', 'Data loss prevention', 'Security policy']],
+ ['pad', 'Save file sync', 'Start a game on one device and pick it up on another. I use Syncthing to keep emulator saves in step between my main PC, my living room PC and an AYN Thor Android handheld.', ['Syncthing', 'Emulation', 'Android']],
+ ['site', 'This site', 'A portfolio that behaves like a 1998 games console: a startup sequence, a rippling water menu and four 3D icons. The water was rebuilt from measurements of the original menu, wave by wave, and the sound is generated live in the browser.', ['WebGL', 'three.js', 'Web Audio']],
+];
+const px = a => `<svg viewBox="0 0 12 12" aria-hidden="true" shape-rendering="crispEdges"><path d="${ART[a].flatMap((r, y) => [...r].map((q, x) => q === '#' ? `M${x} ${y}h1v1h-1z` : '')).join('')}"/></svg>`;
+$('#files').innerHTML = WORK.map((w, i) => `<button id="file-${w[0]}" data-i="${i}">${px(w[0])}${w[1]}</button>`).join('');
+const show = (i, quiet) => { const w = WORK[i]; $$('#files button').forEach((b, j) => b.setAttribute('aria-pressed', j === i)); $('#detail').innerHTML = `<h2>${w[1]}</h2><p>${w[2]}</p><ul class="tags">${w[3].map(t => `<li>${t}</li>`).join('')}</ul>`; if (!quiet) { blip('move'); if (innerWidth <= 760) $('#detail').scrollIntoView({block: 'nearest', behavior: calm ? 'auto' : 'smooth'}); } };
+$$('#files button').forEach(b => b.onclick = () => show(+b.dataset.i)); show(0, true);
+
+/* ================= contact details =================
+   Kept scrambled so harvesters reading the page find nothing; a real press unscrambles one. */
+const SCRAMBLED = {
+  mail: [72, 67, 80, 20, 42, 39, 32, 58, 41, 17, 4, 50, 24, 117, 96, 123, 97, 117, 86, 123, 123, 106],
+  linkedin: [10, 29, 5, 11, 35, 112, 119, 52, 107, 84, 70, 19, 12, 103, 114, 122, 124, 105, 82, 7, 69, 74, 90, 36, 34, 38, 116, 12, 0, 95, 26, 17, 102, 34, 125, 115, 69, 77, 68, 88, 84, 40, 101, 37, 46, 23],
+  github: [68, 89, 84, 79, 53, 33, 58, 7, 23, 54, 68, 31, 22, 99, 41, 108, 96, 116, 87, 67, 86],
+};
+for (const id in SCRAMBLED) $('#show-' + id).onclick = e => {
+  if (!e.isTrusted) return; const to = SCRAMBLED[id].map((n, i) => String.fromCharCode(n ^ (37 + i * 7 & 127))).reverse().join(''), mail = id === 'mail';
+  const a = document.createElement('a'), c = document.createElement('button'); a.href = (mail ? 'mail' + 'to:' : 'https://') + to; a.textContent = to.replace(/^www\.|\/$/g, ''); if (!mail) { a.target = '_blank'; a.rel = 'noopener nofollow'; }
+  c.className = 'act'; c.textContent = 'Copy';
+  c.onclick = async () => { try { await navigator.clipboard.writeText(mail ? to : a.href); c.textContent = 'Copied'; } catch { getSelection().selectAllChildren(a); c.textContent = 'Selected, now copy'; } };
+  $('#' + id).replaceChildren(a, c); a.focus({preventScroll: true}); blip('open');
+};
+
+/* ================= moving around ================= */
+$$('.back').forEach(b => b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4 3 11l7 7M4 11h10a6 6 0 0 1 6 6v3"/></svg>Back');
+function route(first) {
+  const id = ['projects', 'about', 'resume', 'contact'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'menu', was = showing; showing = id;
+  $('#menu').hidden = id !== 'menu'; $('#icons').hidden = $('footer').hidden = id !== 'menu'; $('main').hidden = id === 'menu'; $$('main>section').forEach(s => s.hidden = s.id !== id); $('main').scrollTop = 0;
+  if (first !== true && was !== id) { blip(id === 'menu' ? 'back' : 'open'); if (id === 'menu') links.find(a => a.hash === '#' + was)?.focus({preventScroll: true}); else $('#' + id + ' .back').focus({preventScroll: true}); }
+}
+addEventListener('hashchange', route); route(true);
+function press(b) {
+  if (booting) { if (b === 'a' || b === 'b') $('#skip').click(); return; } if (!$('#go').hidden) { $('#go').click(); return; }
+  if (showing === 'menu') { if (b === 'a') location.hash = links[sel].hash; const n = {left: sel & ~1, right: sel | 1, up: sel & ~2, down: sel | 2}[b]; if (n !== undefined && n !== sel) links[n].focus(); }
+  else if (b === 'b') location.hash = 'menu';
+  else if (showing === 'projects') { const bs = $$('#files button'), i = bs.findIndex(e => e.getAttribute('aria-pressed') === 'true'), n = i + ({left: -1, right: 1, up: -3, down: 3}[b] || 0); if (n !== i && bs[n]) { bs[n].focus(); show(n); } }
+  else if (b === 'up' || b === 'down') $('main').scrollBy(0, b === 'up' ? -80 : 80);
+}
+addEventListener('keydown', e => { const b = {ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down', Escape: 'b'}[e.key]; if (!$('#go').hidden && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); $('#go').click(); } else if (b) { e.preventDefault(); press(b); } });
+const held = {}; setInterval(() => { let ps = []; try { ps = navigator.getGamepads ? [...navigator.getGamepads()].filter(Boolean) : []; } catch {} if (!ps.length) return; const g = ps[0], d = i => g.buttons[i] && g.buttons[i].pressed, st = {a: d(0), b: d(1), up: d(12) || g.axes[1] < -.6, down: d(13) || g.axes[1] > .6, left: d(14) || g.axes[0] < -.6, right: d(15) || g.axes[0] > .6}; for (const q in st) { if (st[q] && !held[q]) press(q); held[q] = st[q]; } }, 40);
+const clock = () => { const d = new Date(), z = n => String(n).padStart(2, 0); $('#clock').textContent = `${z(d.getMonth()+1)}/${z(d.getDate())}/${d.getFullYear()} ${z(d.getHours())}:${z(d.getMinutes())}:${z(d.getSeconds())}`; $('#clock').dateTime = d.toISOString(); }; const beat = () => { clock(); setTimeout(beat, 1005 - Date.now() % 1000); }; beat();
+
+/* ================= power on =================
+   Browsers hold sound back until the first press, so with sound on the page waits for one. */
+if (calm || showing !== 'menu') bootEl.hidden = true;
+else { resize(); let free = false; if (on) { wake(); free = ac && ac.state === 'running'; } if (!on || free) boot(); else { lock(true); $('#go').hidden = false; $('#go').focus({preventScroll: true}); } }
+}
+</script>
+</body>
 </html>
