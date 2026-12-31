@@ -3,7 +3,17 @@
 <head>
 <meta charset="utf-8">
 <title>RQuitugua</title>
-<meta name="claude:search" content="RQuitugua's personal portfolio, styled as a late-1990s game console menu. It opens with a bouncing-ball startup, then a rippling blue water menu with four 3D icons: Projects, About, Resume and Contact. Works with mouse, touch, keyboard and gamepad. Also known as a retro console portfolio or dashboard-style personal site.">
+<meta name="claude:search" content="RQuitugua's personal portfolio, styled as a late-1990s game console menu. It opens with a bouncing-ball startup, then a rippling water menu with 3D icons for Projects, About, Resume, Contact and Snake. Settings change the water colour and time of day, and a 3D pocket console plays Snake on a tiny black and white screen. Works with mouse, touch, keyboard and gamepad. Also known as a retro console portfolio.">
+<meta name="description" content="Robert Quitugua, senior endpoint engineer. Projects, resume and contact, inside a playable late-90s console menu.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rjquitugua.github.io/">
+<meta property="og:title" content="RQuitugua: senior endpoint engineer">
+<meta property="og:description" content="Projects, resume and contact, inside a playable late-90s console menu.">
+<meta property="og:image" content="https://rjquitugua.github.io/preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A console-style menu with five 3D icons over rippling blue water">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-3 -3 6 6%22%3E%3Crect x=%22-3%22 y=%22-3%22 width=%226%22 height=%226%22 rx=%221.3%22 fill=%22%23f1f1f3%22/%3E%3Cpath d=%22M-0.00,-0.00L-0.02,-0.05L-0.06,-0.10L-0.13,-0.12L-0.20,-0.12L-0.27,-0.09L-0.34,-0.04L-0.40,0.04L-0.44,0.15L-0.44,0.27L-0.42,0.40L-0.35,0.53L-0.25,0.64L-0.11,0.74L0.05,0.80L0.24,0.83L0.44,0.81L0.64,0.73L0.83,0.61L0.99,0.44L1.12,0.23L1.19,-0.02L1.21,-0.29L1.17,-0.57L1.06,-0.84L0.88,-1.09L0.65,-1.30L0.36,-1.45L0.04,-1.55L-0.30,-1.56L-0.65,-1.50L-0.98,-1.36L-1.29,-1.14L-1.54,-0.86L-1.72,-0.52L-1.83,-0.13L-1.85,0.27L-1.78,0.67L-1.61,1.06L-1.37,1.40L-1.04,1.68L-0.66,1.89L-0.24,2.00L0.20,2.02L0.63,1.94L1.04,1.76L1.40,1.50L1.69,1.16L1.90,0.77L2.02,0.34L2.05,-0.11L1.98,-0.55L1.81,-0.96L1.56,-1.33L1.24,-1.64L0.85,-1.86L0.43,-2.00L-0.01,-2.05L-0.46,-2.00L-0.88,-1.85L-1.26,-1.62L-1.58,-1.31L-1.82,-0.94L-1.98,-0.52L-2.05,-0.08L-2.02,0.36L-1.89,0.79L-1.68,1.18L-1.38,1.51L-1.02,1.78L-0.61,1.96L-0.18,2.04L0.27,2.03L0.70,1.93L1.10,1.73L1.45,1.45L2.16,2.16%22 fill=%22none%22 stroke=%22%23c4124f%22 stroke-width=%22.55%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
 <style>
@@ -32,13 +42,20 @@ header time{white-space:nowrap;font-weight:800;font-size:17px;letter-spacing:.02
 #menu a{position:absolute;z-index:2;text-decoration:none;display:flex;align-items:flex-end;justify-content:center;border-radius:28px}
 #menu span{position:absolute;display:grid;place-items:center;height:44px;padding:0 20px;border-radius:22px;border:4px solid;text-shadow:2px 2px 0 #0007;transition:filter .15s,transform .15s}
 #menu a:is(:hover,.on) span{filter:brightness(1.22) saturate(1.15);transform:scale(1.07)}
-.orange{background:#a87c68;border-color:#c9a383!important}.green{background:#46988a;border-color:#58c09c!important}.blue{background:#378cc4;border-color:#56b4dc!important}.pink{background:#b456a8;border-color:#d284cc!important}
+.orange{background:#a87c68;border-color:#c9a383!important}.green{background:#46988a;border-color:#58c09c!important}.blue{background:#378cc4;border-color:#56b4dc!important}.gold{background:#c0902a;border-color:#ecc95c!important}.pink{background:#b456a8;border-color:#d284cc!important}
 footer{position:fixed;z-index:3;inset:auto 0 max(8px,env(safe-area-inset-bottom));display:flex;justify-content:center;gap:clamp(8px,3vw,28px)}
-footer button{display:flex;align-items:center;gap:8px;min-height:46px;padding:0;background:none;border:0;border-radius:24px;text-shadow:2px 2px 0 #0007;transition:filter .15s,transform .15s}
+footer .oval{display:flex;align-items:center;gap:8px;min-height:46px;padding:0;background:none;border:0;border-radius:24px;text-shadow:2px 2px 0 #0007;transition:filter .15s,transform .15s}
 footer i{display:grid;place-items:center;width:66px;height:38px;border-radius:50%;background:radial-gradient(ellipse at 42% 22%,#8fdcd8 0,#46a6aa 38%,#2b7f88 78%,#1f626d);box-shadow:inset 0 -3px 3px #0d3f4a99,inset 0 2px 2px #d4fffb88,0 3px 0 #1b4a63,0 5px 6px #0b1f5a66}
 footer svg{width:26px;height:26px;fill:#0c1420}
-footer button:is(:hover,:focus-visible){filter:brightness(1.18);transform:scale(1.06)}
-footer button:active{transform:translateY(3px)}footer button:active i{box-shadow:inset 0 3px 4px #0d3f4acc,0 0 0 #1b4a63}
+footer .oval:is(:hover,:focus-visible){filter:brightness(1.18);transform:scale(1.06)}
+footer .oval:active{transform:translateY(3px)}footer .oval:active i{box-shadow:inset 0 3px 4px #0d3f4acc,0 0 0 #1b4a63}
+footer .oval{text-decoration:none}
+body.pad :focus{outline:3px solid #ffe14a;outline-offset:3px}
+#pocket{position:fixed;z-index:3;right:max(14px,2vw);bottom:max(10px,env(safe-area-inset-bottom));width:82px;height:88px;padding:0;border:0;border-radius:24px 24px 34px 34px;background:linear-gradient(160deg,#f0588a,#c4124f 55%,#970b3a);box-shadow:inset 0 2px 2px #ffb7cf99,inset 0 -4px 5px #5e042299,0 4px 10px #0b1f5a77;transition:transform .15s,filter .15s}
+#pocket:is(:hover,:focus-visible){transform:translateY(-3px) rotate(-3deg) scale(1.06);filter:brightness(1.1)}
+#pocket canvas{position:absolute;inset:11px auto auto 9px;width:64px;height:42.67px;border-radius:4px;box-shadow:0 0 0 3px #2a2036;image-rendering:pixelated;background:#e9ece4}
+#pocket b{position:absolute;left:50%;bottom:11px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#ffd84a;box-shadow:-20px 0 0 -3px #59c4c0,20px 0 0 -3px #59c4c0}
+@media(max-width:560px){footer{gap:26px}footer .oval{flex-direction:column;gap:2px}footer i{width:58px;height:34px}#pocket{width:70px;height:76px;right:10px}#pocket canvas{inset:9px auto auto 8px;width:54px;height:36px}#pocket b{bottom:9px}}
 #sound[aria-pressed=false] .waves,#sound[aria-pressed=true] .mute{display:none}
 </style>
 <header>
@@ -50,10 +67,11 @@ footer button:active{transform:translateY(3px)}footer button:active i{box-shadow
   <a href="#about"><span class="con green">About</span></a>
   <a href="#resume"><span class="con blue">Resume</span></a>
   <a href="#contact"><span class="con pink">Contact</span></a>
+  <a href="#snake" role="button"><span class="con gold">Snake</span></a>
 </nav>
 
 <style>
-main{position:fixed;z-index:2;inset:62px 0 0;overflow-y:auto;padding:clamp(16px,3vw,36px) max(16px,4vw) 36px}
+main{position:fixed;z-index:2;inset:62px 0 0;overflow-y:auto;padding:clamp(16px,3vw,36px) max(16px,4vw) 112px}
 main>section{max-width:1080px;margin:auto;animation:in .35s ease-out}
 @keyframes in{from{opacity:0;transform:translateY(18px)}}
 .top{background:#4f5379ee;border-radius:14px 14px 0 0;border-bottom:4px solid #3c4064;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
@@ -71,6 +89,8 @@ main>section{max-width:1080px;margin:auto;animation:in .35s ease-out}
 #files button[aria-pressed=true] svg{background:#d6ec66}
 .card{background:#4b48b4;border-radius:12px;padding:24px;align-self:start;position:sticky;top:0}
 .card h2{font-size:28px;line-height:1.1}
+.stat{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;margin:14px 0 12px;padding:12px 16px;background:#2f2d86;border-radius:10px}.stat s{color:#c9c8f4;font-size:18px}.stat strong{font-size:34px;line-height:1.1;color:#ffe14a}.stat small{flex-basis:100%;font-size:15px}
+.card p{margin-top:10px}
 .tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .tags li{background:#2f2d86;border-radius:14px;padding:3px 12px;font-size:15px}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.card{position:static;padding:18px}.top{padding:14px 16px}.top h1{font-size:24px}header{padding:0 16px}header time{font-size:14px}header svg{height:34px}#files{gap:10px}#files button{padding:9px;font-size:13px}}
@@ -79,6 +99,7 @@ main>section{max-width:1080px;margin:auto;animation:in .35s ease-out}
 .rows h3{font-size:17px;font-weight:800}
 .act{background:#35b04a;color:#06250d;border:0;border-radius:22px;min-height:44px;padding:0 20px;font-weight:800}.act:hover{background:#4fcb64}
 #reach>*{display:flex;align-items:center}#reach a{color:#ffe98a;overflow-wrap:anywhere;display:inline-block;padding:8px 0}.veil{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+#pdf a{display:inline-flex;align-items:center;text-decoration:none}#pdf+h2{margin-top:22px!important}
 #cv h2:not(:first-child){margin-top:34px}
 details{border-top:2px solid #ffffff2e}
 summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:24px minmax(0,1fr) auto;column-gap:10px;padding:16px 0;align-items:baseline}summary::-webkit-details-marker{display:none}
@@ -106,8 +127,9 @@ details ul{padding:0 0 20px 54px;max-width:82ch}details li{margin-top:8px}detail
 <section id="resume" hidden>
   <div class="top"><h1 class="con">Resume</h1><a class="back" href="#menu"></a></div>
   <div class="body" id="cv">
+    <p id="pdf"><a class="act" href="https://rjquitugua.github.io/Robert_Quitugua_Resume.pdf" target="_blank" rel="noopener">Open PDF version</a></p>
     <h2>Work experience</h2>
-    <details open><summary><strong>Senior Endpoint Engineer</strong><em>A county healthcare district</em><span>10/2025 – Present</span></summary><ul><li>Defined and executed modern workplace architecture strategy, moving legacy SCCM workloads to a cloud-first Intune and Entra ID platform aligned with enterprise standards.</li><li>Served as architectural advisor to infrastructure, security and operations teams, making sure endpoint, identity and access strategies supported wider business and security objectives.</li><li>Designed current-state and future-state architecture for device management, identity governance and endpoint security, improving scalability and operational efficiency.</li><li>Established architecture standards and guardrails for OS lifecycle management, application deployment and security baselines.</li><li>Led the migration from CrowdStrike to Microsoft Defender for Endpoint, validating coverage, telemetry and operational readiness.</li><li>Developed automation frameworks in PowerShell and Graph for policy-driven provisioning, compliance enforcement and self-healing remediation.</li><li>Partnered with identity and security leadership to align Conditional Access, RBAC and device trust models with risk tolerance and compliance requirements.</li><li>Created, deployed and maintained role-based Horizon VDI environments.</li><li>Architected a Windows Autopilot solution for zero-touch or one-touch deployment to new employees and replacement devices.</li><li>Used AI integrated with VS Code for automation work such as Intune and Defender reporting software suites.</li></ul></details>
+    <details open><summary><strong>Senior Endpoint Engineer</strong><em>A county healthcare district</em><span>10/2025 – Present</span></summary><ul><li>Manage more than 1,600 devices at a 99.9% compliance rate.</li><li>Defined and executed modern workplace architecture strategy, moving legacy SCCM workloads to a cloud-first Intune and Entra ID platform aligned with enterprise standards.</li><li>Served as architectural advisor to infrastructure, security and operations teams, making sure endpoint, identity and access strategies supported wider business and security objectives.</li><li>Designed current-state and future-state architecture for device management, identity governance and endpoint security, improving scalability and operational efficiency.</li><li>Established architecture standards and guardrails for OS lifecycle management, application deployment and security baselines.</li><li>Moved all 1,600+ devices from CrowdStrike to Microsoft Defender for Endpoint, validating coverage, telemetry and operational readiness.</li><li>Developed automation frameworks in PowerShell and Graph for policy-driven provisioning, compliance enforcement and self-healing remediation.</li><li>Partnered with identity and security leadership to align Conditional Access, RBAC and device trust models with risk tolerance and compliance requirements.</li><li>Packaged more than 50 applications for deployment.</li><li>Created, deployed and maintained role-based Horizon VDI environments.</li><li>Architected a Windows Autopilot solution for zero-touch or one-touch deployment to new employees and replacement devices, cutting two hours of manual work per PC to three minutes.</li><li>Used AI integrated with VS Code for automation work such as Intune and Defender reporting software suites.</li></ul></details>
     <details><summary><strong>Cloud Systems Architect</strong><em>A mental healthcare facility</em><span>12/2024 – 06/2025</span></summary><ul><li>Acted as cloud and identity architecture lead, designing secure Azure IaaS and Microsoft 365 platforms aligned with HIPAA and SOC 2 requirements.</li><li>Defined cloud architecture roadmaps spanning identity, collaboration, infrastructure, monitoring and security.</li><li>Partnered with IT leadership to evaluate products, vendor roadmaps and cloud capabilities, with recommendations on investment and platform direction.</li><li>Led hybrid Entra ID and Active Directory architecture, including migration strategy, SAML integrations, MFA design and Conditional Access enforcement.</li><li>Established governance models for Teams, SharePoint, OneDrive and Exchange.</li><li>Implemented compliance and audit automation with Power Automate and PowerShell, reducing manual oversight and improving control reliability.</li><li>Provided architectural oversight for monitoring, patching and resilience, reducing downtime and improving service health visibility.</li><li>Mentored engineers and worked across teams to turn business objectives into secure, scalable solutions.</li></ul></details>
     <details><summary><strong>Microsoft Azure Cloud Engineer</strong><em>An accountable care organization</em><span>12/2023 – 12/2024</span></summary><ul><li>Designed and maintained enterprise cloud and identity architecture, aligning Azure infrastructure, Microsoft 365 services and security strategy.</li><li>Developed future-state models for governance, compliance and identity lifecycle management across hybrid environments.</li><li>Defined and enforced standards for access control, data protection, retention and auditability under HIPAA.</li><li>Implemented platform-level monitoring and early-warning controls across Azure and Microsoft 365.</li><li>Led automation-first initiatives, including onboarding and offboarding validation, QA security testing and continuous compliance workflows.</li><li>Worked with application, security and operations teams to identify architectural risks and design mitigations.</li><li>Provided architectural guidance during planning and blueprint sessions.</li><li>Supported limited C# development to resolve infrastructure-related defects.</li></ul></details>
     <details><summary><strong>IT and Software Application Support Engineer</strong><em>A biotech software company</em><span>02/2023 – 08/2023</span></summary><ul><li>Automated software deployments across six biotech medical sites using PowerShell, cutting setup time by 60% and improving consistency.</li><li>Maintained SOC 2 and HIPAA compliance through ongoing work with Vanta.</li><li>Partnered with stakeholders and engineers to define requirements and build QA flows.</li><li>Led Agile development cycles in JIRA and Smartsheet, managing sprints, backlog and test automation integration.</li><li>Turned client requests into backlog items, adding checkpoints and QA improvements that strengthened product reliability.</li></ul></details>
@@ -116,6 +138,29 @@ details ul{padding:0 0 20px 54px;max-width:82ch}details li{margin-top:8px}detail
     <div class="rows"><h3>Endpoint</h3><p>Intune, Windows Autopilot, SCCM, Microsoft Defender for Endpoint, Horizon VDI</p><h3>Identity</h3><p>Entra ID, Active Directory, Azure AD Connect, Conditional Access, SAML, MFA, RBAC</p><h3>Cloud</h3><p>Microsoft Azure, Amazon Web Services, Vultr</p><h3>Microsoft 365</h3><p>365 Admin, Exchange Admin, Teams, SharePoint, OneDrive, Office suite</p><h3>Automation</h3><p>PowerShell, Microsoft Graph, Power Automate, C#</p><h3>Delivery</h3><p>Git, GitHub, JIRA, Smartsheet, Google Workspace</p></div>
     <h2>Education</h2>
     <p><strong>A.S. Computer Programming</strong><br>A Florida state college</p>
+  </div>
+</section>
+<section id="settings" hidden>
+<style>
+#settings{max-width:760px}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px}
+.pick button{border:3px solid #ffffff3d;background:#23274d;border-radius:24px;min-height:46px;padding:0 18px;font-weight:600;display:flex;align-items:center;gap:10px}
+.pick button:hover{background:#2f3566}.pick button[aria-pressed=true]{border-color:#ffd84a;background:#3d4486}
+.pick i{width:24px;height:24px;border-radius:50%;box-shadow:0 0 0 2px #ffffff99}
+#settings h2:not(:first-child){margin-top:28px}
+.dial{display:flex;align-items:center;gap:18px;margin-top:16px}.dial output{flex:none;width:168px;text-align:right}
+#hour{flex:1;height:44px;margin:0;appearance:none;-webkit-appearance:none;background:none;cursor:pointer}
+#hour::-webkit-slider-runnable-track{height:16px;border-radius:8px;border:2px solid #ffffff88;background:linear-gradient(90deg,#1c2450,#262a60 19%,#f0a08c 27%,#a8d4e8 39%,#a8d4e8 66%,#ffae5c 74%,#e0644e 79%,#4a3570 85%,#1c2450)}
+#hour::-moz-range-track{height:14px;border-radius:8px;border:2px solid #ffffff88;background:linear-gradient(90deg,#1c2450,#262a60 19%,#f0a08c 27%,#a8d4e8 39%,#a8d4e8 66%,#ffae5c 74%,#e0644e 79%,#4a3570 85%,#1c2450)}
+#hour::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-10px;border-radius:50%;background:#ffd84a;border:3px solid #7a5600}
+#hour::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#ffd84a;border:3px solid #7a5600}
+@media(max-width:560px){.dial{flex-direction:column;align-items:stretch;gap:4px}.dial output{width:auto;text-align:left}.pick button{padding:0 14px}}
+</style>
+  <div class="top"><h1 class="con">Settings</h1><a class="back" href="#menu"></a></div>
+  <div class="body">
+    <h2 id="lc">Water colour</h2><div class="pick" id="colours" role="group" aria-labelledby="lc"></div>
+    <h2 id="lt">Time of day</h2><div class="pick" id="modes" role="group" aria-labelledby="lt"><button id="mode-live">Follow my clock</button><button id="mode-manual">Set it myself</button><button id="mode-day">Always midday</button></div>
+    <div class="dial"><input type="range" id="hour" min="0" max="1430" step="10" aria-label="Time of day"><output class="con" id="hourtext" for="hour"></output></div>
   </div>
 </section>
 <section id="contact" hidden>
@@ -127,7 +172,28 @@ details ul{padding:0 0 20px 54px;max-width:82ch}details li{margin-top:8px}detail
   </div>
 </section>
 </main>
-<footer class="con"><button id="sound" aria-pressed="true"><i><svg viewBox="0 0 13 13" shape-rendering="crispEdges" aria-hidden="true"><path d="M5 1h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM5 11h1v1h-1z"/><path class="waves" d="M10 1h1v1h-1zM11 2h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1zM9 5h1v1h-1zM12 5h1v1h-1zM9 6h1v1h-1zM12 6h1v1h-1zM9 7h1v1h-1zM12 7h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM11 10h1v1h-1zM10 11h1v1h-1z"/><path class="mute" d="M7 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1z"/></svg></i><span>Sound on</span></button><button id="replay" aria-label="Replay startup"><i><svg viewBox="0 0 13 13" shape-rendering="crispEdges" aria-hidden="true"><path d="M4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1z"/></svg></i><span>Replay</span></button></footer>
+<footer class="con"><button class="oval" id="sound" aria-pressed="true"><i><svg viewBox="0 0 13 13" shape-rendering="crispEdges" aria-hidden="true"><path d="M5 1h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM5 11h1v1h-1z"/><path class="waves" d="M10 1h1v1h-1zM11 2h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1zM9 5h1v1h-1zM12 5h1v1h-1zM9 6h1v1h-1zM12 6h1v1h-1zM9 7h1v1h-1zM12 7h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM11 10h1v1h-1zM10 11h1v1h-1z"/><path class="mute" d="M7 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1z"/></svg></i><span>Sound</span></button><button class="oval" id="replay" aria-label="Replay startup"><i><svg viewBox="0 0 13 13" shape-rendering="crispEdges" aria-hidden="true"><path d="M4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1z"/></svg></i><span>Replay</span></button><a class="oval" id="tosettings" href="#settings"><i><svg viewBox="0 0 13 13" shape-rendering="crispEdges" aria-hidden="true"><path d="M5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1z"/></svg></i><span>Settings</span></a></footer>
+<button id="pocket" hidden aria-label="Play Snake on the pocket console" title="Play Snake"><canvas width="48" height="32" aria-hidden="true"></canvas><b></b></button>
+
+<style>
+#game{position:fixed;z-index:6;inset:0;background:#0c1440b8;display:flex;flex-direction:column;align-items:center;touch-action:none;user-select:none;-webkit-user-select:none}
+#stage{flex:1;width:100%;position:relative;min-height:0}#stage canvas{position:absolute}
+#lcd{inset:0!important;margin:auto;width:min(90vw,480px)!important;height:auto!important;aspect-ratio:3/2;border:14px solid #c4124f;border-radius:24px}
+#shut{position:absolute;z-index:1;top:max(14px,env(safe-area-inset-top));right:max(16px,4vw)}
+#hint{padding:0 16px max(20px,env(safe-area-inset-bottom));text-align:center;font-weight:600}
+#pad{display:none;grid-template:repeat(3,58px)/repeat(3,74px);gap:4px;padding-bottom:max(14px,env(safe-area-inset-bottom))}
+#pad button{border:0;border-radius:18px;background:radial-gradient(ellipse at 42% 22%,#8fdcd8,#46a6aa 40%,#2b7f88);box-shadow:inset 0 -3px 3px #0d3f4a99,0 3px 0 #1b4a63;display:grid;place-items:center}
+#pad button:active{transform:translateY(3px);box-shadow:none}#pad svg{width:28px;fill:#0c1420}
+#pad .go{background:#ffd84a;color:#3a2a00;font-weight:800;box-shadow:0 3px 0 #a37a00}
+@media(pointer:coarse),(max-width:700px){#pad{display:grid}#hint{display:none}}
+@media(max-height:520px) and (pointer:coarse){#game{flex-direction:row}#stage{height:100%}#pad{padding:0 24px 0 0}}
+</style>
+<div id="game" role="dialog" aria-modal="true" aria-label="Snake" hidden>
+  <button class="back" id="shut"></button>
+  <div id="stage"><canvas id="dev" aria-hidden="true"></canvas><canvas id="lcd" width="480" height="320" hidden></canvas></div>
+  <p id="hint">Arrow keys steer. Space starts and pauses. Esc closes.</p>
+  <div id="pad"></div><p class="con" id="say" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+</div>
 
 <style>
 #boot{position:fixed;z-index:9;inset:0;background:#d9dade;color:#3b3d44;transition:opacity .9s}
@@ -143,6 +209,28 @@ details ul{padding:0 0 20px 54px;max-width:82ch}details li{margin-top:8px}detail
 {
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ================= water colour and time of day =================
+   Midday in "Original" is exactly the measured console look. Everything else is mixed from it. */
+const COLOURS = { // sky top, sky bottom, deep cloud, light cloud
+  original: ['Original', [176,208,208], [64,96,192], [0,60,185], [240,255,255]],
+  rose:     ['Rose',     [240,206,214], [176,56,112], [150,14,74], [255,240,246]],
+  lagoon:   ['Lagoon',   [198,232,214], [20,124,136], [0,92,108], [238,255,246]],
+  violet:   ['Violet',   [214,204,240], [92,66,184], [66,30,164], [246,240,255]],
+  silver:   ['Silver',   [222,224,230], [98,104,124], [66,72,94], [252,252,255]],
+};
+const HOURS = [ // hour, light, glow colour, glow strength, stars
+  [0, [.17,.21,.40], [40,50,110], 0, 1], [4.8, [.19,.23,.43], [60,50,110], .05, 1], [6.3, [.72,.60,.74], [255,168,140], .5, .15], [7.6, [.96,.90,.90], [255,214,170], .3, 0], [9.5, [1,1,1], [255,255,255], 0, 0],
+  [16, [1,1,1], [255,255,255], 0, 0], [17.6, [.96,.82,.74], [255,184,96], .42, 0], [18.8, [.74,.52,.62], [255,112,78], .55, .1], [20.2, [.36,.33,.56], [120,64,130], .28, .7], [21.6, [.20,.24,.44], [40,50,110], 0, 1], [24, [.17,.21,.40], [40,50,110], 0, 1]];
+const water = {colour: 'original', mode: 'live', at: 1110}; try { const s = JSON.parse(localStorage.getItem('water') || '{}'); if (COLOURS[s.colour]) water.colour = s.colour; if (['live', 'manual', 'day'].includes(s.mode)) water.mode = s.mode; if (s.at >= 0 && s.at < 1440) water.at = +s.at; } catch {}
+const minutes = () => { const d = new Date(); return water.mode === 'live' ? d.getHours() * 60 + d.getMinutes() : water.mode === 'manual' ? water.at : 720; };
+let goal = [], redraw = () => {};
+function setMood() {
+  const t = minutes() / 60, i = Math.max(1, HOURS.findIndex(k => k[0] >= t)), p = HOURS[i-1], q = HOURS[i], u = (t - p[0]) / (q[0] - p[0]), m = (x, y) => x + (y - x) * u;
+  const light = p[1].map((v, k) => m(v, q[1][k])), glow = p[2].map((v, k) => m(v, q[2][k]) / 255), w = m(p[3], q[3]), n = m(p[4], q[4]), c = COLOURS[water.colour], dim = (v, k, s) => { const x = v / 255 * light[k]; return x + (glow[k] - x) * s; };
+  goal = [...c[1].map((v, k) => dim(v, k, w)), ...c[2].map((v, k) => dim(v, k, w * .22)), ...c[3].map(v => v / 255), ...c[4].map(v => v / 255), ...light, ...glow, w * .6, water.colour === 'original' ? 1 : 0, n]; redraw();
+}
+setMood();
 
 /* ================= water =================
    Two wave grids over a vertical gradient. The numbers were measured from the
@@ -167,9 +255,14 @@ void main(){
   vec3 p=vec3(0.,-109.172,-351.347)+z*vec3(0.,.95496,-.29673)+r*cos(w)*vec3(1.,0.,0.)+r*sin(w)*vec3(0.,-.29673,-.95496);
   float k=r>20.?(r-20.)/17.5:(20.-r)/8.5; al=g<.13?0.:clamp(60.*(1.-k*k)/255.,0.,1.); gl_Position=project(p);
 }`;
-const cloud = `precision mediump float; varying vec2 uv; varying float al; uniform sampler2D s; void main(){ gl_FragColor=vec4(texture2D(s,uv).rgb,al); }`;
+const cloud = `precision mediump float; varying vec2 uv; varying float al; uniform sampler2D s; uniform vec3 D,L,T,G; uniform float w,o;
+void main(){ vec3 c=texture2D(s,uv).rgb; float k=c.r; c=mix(mix(D,L,k),c,o)*T; gl_FragColor=vec4(mix(c,G,w*k),al); }`;
 const gradV = `attribute vec2 a; varying float y; void main(){ y=a.y; gl_Position=vec4(a.x*2.-1.,1.-a.y*2.,0.,1.); }`;
-const gradF = `precision mediump float; varying float y; void main(){ gl_FragColor=vec4(mix(vec3(176.,208.,208.),vec3(64.,96.,192.),y)/255.,1.); }`;
+const gradF = `precision highp float; varying float y; uniform vec3 A,B; uniform float n,t,W;
+float h(vec2 p){ return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.547); }
+void main(){ vec3 c=mix(A,B,y); vec2 g=gl_FragCoord.xy/W*90., i=floor(g); float r=h(i);
+  if(r>.975&&n>0.){ vec2 q=fract(g)-vec2(.3+.4*h(i+7.),.3+.4*h(i+13.)); c+=n*smoothstep(.17,.03,length(q))*smoothstep(.62,.15,y)*(.65+.35*sin(t*.03+r*900.)); }
+  gl_FragColor=vec4(c,1.); }`;
 function prog(v, f) { const p = gl.createProgram(); [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]].forEach(([k, s]) => { const o = gl.createShader(k); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(o)); gl.attachShader(p, o); }); gl.bindAttribLocation(p, 0, 'a'); gl.linkProgram(p); return p; }
 function grid(n) { const v = [], c = (x, y) => v.push(x / n, y / n); for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { c(x,y); c(x+1,y); c(x,y+1); c(x,y+1); c(x+1,y); c(x+1,y+1); }
   const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(v), gl.STATIC_DRAW); return [b, v.length / 2]; }
@@ -187,15 +280,19 @@ rank.forEach((k, i) => { const q = i / (N * N - 1), j = Math.max(1, ramp.findInd
 gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, N, N, 0, gl.RGBA, gl.UNSIGNED_BYTE, px); gl.generateMipmap(gl.TEXTURE_2D);
 gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
 gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.enableVertexAttribArray(0);
+let now = goal.slice();
 const draw = ms => {
+  now = now.map((v, i) => calm ? goal[i] : v + (goal[i] - v) * .06);
   const d = Math.min(devicePixelRatio || 1, 2), w = Math.round(innerWidth * d), h = Math.round(innerHeight * d);
   if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } gl.viewport(0, 0, w, h);
   const wide = Math.max(1, 1 / (w / h / (4 / 3)) * .62); // the scene fills wide windows; tall ones crop the sides
   layers.forEach(([p, [b, n]], i) => { gl.useProgram(p); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl[i ? 'enable' : 'disable'](gl.BLEND);
-    if (i) { gl.uniform1f(gl.getUniformLocation(p, 't'), ms * .06 + 600); gl.uniform4f(gl.getUniformLocation(p, 'V'), wide, 0, 0, 0); } gl.drawArrays(gl.TRIANGLES, 0, n); });
+    const U = q => gl.getUniformLocation(p, q); gl.uniform1f(U('t'), ms * .06 + 600);
+    if (i) { gl.uniform4f(U('V'), wide, 0, 0, 0); gl.uniform3fv(U('D'), now.slice(6, 9)); gl.uniform3fv(U('L'), now.slice(9, 12)); gl.uniform3fv(U('T'), now.slice(12, 15)); gl.uniform3fv(U('G'), now.slice(15, 18)); gl.uniform1f(U('w'), now[18]); gl.uniform1f(U('o'), now[19]); }
+    else { gl.uniform3fv(U('A'), now.slice(0, 3)); gl.uniform3fv(U('B'), now.slice(3, 6)); gl.uniform1f(U('n'), now[20]); gl.uniform1f(U('W'), Math.max(w, h * .8)); } gl.drawArrays(gl.TRIANGLES, 0, n); });
   if (!calm) requestAnimationFrame(draw);
 };
-draw(0); if (calm) addEventListener('resize', () => draw(0));
+draw(0); if (calm) { redraw = () => draw(0); addEventListener('resize', redraw); }
 }}
 
 /* ================= sound, all generated ================= */
@@ -222,9 +319,10 @@ const TUNES = { // [note, start, length, loudness, brightness]
   open: [[293.66, 0, .7, .042, 2600], [440, .045, .7, .04, 3000], [659.26, .09, .75, .038, 3600], [739.99, .135, .85, .036, 4200]],
   back: [[659.26, 0, .32, .042, 2800], [440, .07, .45, .046, 1900]],
 };
-const sfx = (bus, kind, t) => [[0, 0, 1], [.115, -.75, .4], [.23, .75, .22]].slice(0, kind === 'move' ? 2 : 3).forEach(([d, pan, v]) => TUNES[kind].forEach(([hz, s, len, vol, b]) => chip(bus, t + d + s, hz, len, vol * v, pan, b * (1 - d))));
+Object.assign(TUNES, {eat: [[880, 0, .14, .05, 4200], [1318.5, .05, .2, .045, 5000]], over: [[392, 0, .3, .05, 1800], [311.13, .12, .3, .05, 1500], [220, .24, .6, .055, 1100]]});
+const sfx = (bus, kind, t) => [[0, 0, 1], [.115, -.75, .4], [.23, .75, .22]].slice(0, kind === 'move' || kind === 'eat' ? 2 : 3).forEach(([d, pan, v]) => TUNES[kind].forEach(([hz, s, len, vol, b]) => chip(bus, t + d + s, hz, len, vol * v, pan, b * (1 - d))));
 function blip(kind) { if (on && ac && ac.state === 'running') sfx(ac.destination, kind, ac.currentTime + .01); }
-const label = () => { $('#sound span').textContent = on ? 'Sound on' : 'Sound off'; $('#sound').setAttribute('aria-pressed', on); }; label();
+const label = () => { $('#sound').setAttribute('aria-pressed', on); }; label();
 $('#sound').onclick = () => { on = !on; label(); try { localStorage.setItem('sound', on ? 'on' : 'off'); } catch {} if (on) { wake(); blip('open'); } };
 addEventListener('pointerdown', () => on && wake(), true); addEventListener('keydown', () => on && wake(), true);
 
@@ -276,7 +374,7 @@ function score() {
   [196, 293.66, 392].forEach(z => go(30, z / 2, 5, .07, 'triangle')); for (let i = 0; i < 20; i++) go(DRAW + i * 3, SCALE[i % 5] * (i > 9 ? 2 : 1), .35, .06);
   [130.81, 261.63, 392, 587.33, 659.25, 987.77].forEach((z, i) => go(DONE + i, z, 3.6, .13, i ? 'sine' : 'triangle'));
 }
-const bootEl = $('#boot'), under = $$('header,#menu,main,footer'); let booting = false, start = 0, raf = 0, hold = 0;
+const bootEl = $('#boot'), under = $$('header,#menu,main,footer,#pocket'); let booting = false, start = 0, raf = 0, hold = 0;
 const lock = v => under.forEach(e => e.inert = v);
 function close() { if (!booting) return; booting = false; cancelAnimationFrame(raf); clearTimeout(hold); bootEl.classList.add('out'); lock(false); $('#skip').hidden = true; setTimeout(() => { if (!booting) bootEl.hidden = true; }, 950); }
 function tick(now) { frame = Math.max(0, (now - start) / 1000 * FPS); paint(); if (frame >= END) hold = setTimeout(close, 1100); else raf = requestAnimationFrame(tick); }
@@ -288,10 +386,11 @@ addEventListener('resize', () => { if (!bootEl.hidden) resize(); });
 
 /* ================= the four icons ================= */
 const links = $$('#menu a'); let sel = 0, showing = 'menu', k = 1, spots = [];
-const WIDE = {w: 640, h: 480, i: [[208,150],[417,150],[178,332],[410,330]], l: [[268,226],[484,226],[262,392],[486,392]]};
-const TALL = {w: 400, h: 640, i: [[112,190],[292,190],[112,408],[292,408]], l: [[118,282],[292,282],[112,500],[292,500]]};
+// icon and label centres: Projects, About (middle), Resume, Contact, Snake
+const WIDE = {w: 640, h: 480, i: [[128,146],[312,216],[488,150],[128,330],[492,324]], l: [[184,220],[334,300],[536,220],[184,396],[540,396]]};
+const TALL = {w: 400, h: 640, i: [[100,168],[200,314],[300,168],[100,432],[300,432]], l: [[104,258],[200,404],[300,258],[104,522],[300,522]]};
 function place() {
-  const w = innerWidth, h = innerHeight, S = w / h < .85 ? TALL : WIDE; k = Math.min(w / S.w, h / S.h); const ox = (w - S.w * k) / 2, oy = (h - S.h * k) / 2, z = Math.max(.72, Math.min(1.5, k));
+  const w = innerWidth, h = innerHeight, S = w / h < .85 ? TALL : WIDE; k = Math.min(w / S.w, (h < 460 ? h - 36 : h) / S.h); const ox = (w - S.w * k) / 2, oy = (h - S.h * k) / 2, z = Math.max(.72, Math.min(1.5, k));
   spots = S.i.map(([x, y]) => [ox + x * k, oy + y * k]);
   links.forEach((a, i) => { const [ix, iy] = spots[i], lx = ox + S.l[i][0] * k, ly = oy + S.l[i][1] * k, s = a.firstElementChild, hw = 62 * k;
     a.style.cssText = `left:${ix - hw}px;top:${iy - 60 * k}px;width:${Math.max(hw * 2, lx - ix + hw + 55 * z)}px;height:${ly - iy + 60 * k + 24 * z}px`;
@@ -299,7 +398,7 @@ function place() {
 }
 const pick = (i, quiet) => { if (i !== sel && !quiet) blip('move'); sel = i; links.forEach((a, j) => a.classList.toggle('on', j === i)); };
 links.forEach((a, i) => { a.onpointerenter = () => pick(i); a.onfocus = () => pick(i); });
-let resizeIcons = () => {};
+let resizeIcons = () => {}, makeDev = null;
 if (window.THREE) try {
   const T = THREE, ren = new T.WebGLRenderer({canvas: $('#icons'), alpha: true, antialias: true}), scene = new T.Scene(), cam = new T.OrthographicCamera(0, 1, 0, -1, -2000, 2000);
   ren.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); scene.add(new T.AmbientLight(0xc4c8e0, .72)); const sun = new T.DirectionalLight(0xffffff, .62); sun.position.set(-.5, .8, 1); scene.add(sun);
@@ -331,14 +430,41 @@ if (window.THREE) try {
   add(bx, box(1.5, .28, .3, .1, .05), 0x8f1f22, 0, .55, 2.6); add(bx, box(.7, .22, .35, .08, .04), 0xf0c23a, 0, -.45, 2.62);
   add(bx, box(.16, 2, .34, .04, .03), 0xf0c23a, 1.72, 1.4, .3); add(bx, box(.16, .8, 1.1, .06, .03), 0xf0c23a, 1.72, 2.2, -.05); add(bx, cyl(.26, .26, .3, 14), 0xb88a18, 1.66, .5, .3, 0, 0, Math.PI / 2);
   bx.rotation.y = -.72; bx.position.y = .9; mb.add(bx); add(mb, box(.8, 2.6, .8, .06, .06), 0xb98a5c, 0, -2, 0); add(mb, cyl(1.5, 1.7, .4, 18), 0x5fae52, 0, -3.3, 0);
-  const icons = [pc, id, cb, mb], rest = [[.22, -.3, 0], [.06, .22, 0], [.1, -.3, .06], [.2, 0, 0]], size = [17, 15.4, 17, 16.6];
+  // Snake: the pocket console, with its screen running
+  const egg = (w, t, b2) => { const s = new T.Shape(); s.moveTo(0, t); s.bezierCurveTo(w * .8, t, w * .98, t * .82, w, t * .3); s.bezierCurveTo(w * 1.06, b2 * .45, w * .92, b2, 0, b2); s.bezierCurveTo(-w * .92, b2, -w * 1.06, b2 * .45, -w, t * .3); s.bezierCurveTo(-w * .98, t * .82, -w * .8, t, 0, t); return s; };
+  const sk = new T.Group(), live = new T.CanvasTexture($('#pocket canvas')); live.magFilter = live.minFilter = T.NearestFilter; live.generateMipmaps = false;
+  const eggy = new T.ExtrudeGeometry(egg(3.75, 4.6, -5), {depth: 1.1, bevelEnabled: true, bevelSize: .45, bevelThickness: .45, bevelSegments: 5, curveSegments: 24}); eggy.translate(0, 0, -.55);
+  add(sk, eggy, M(0xd01c5a, {shininess: 60, specular: 0x774455})); add(sk, box(6.5, 4.75, .3, .7, .1), 0x2a2036, 0, 1.3, 1); add(sk, new T.PlaneGeometry(5.7, 3.8), new T.MeshBasicMaterial({map: live}), 0, 1.42, 1.18);
+  add(sk, new T.TorusGeometry(.62, .2, 10, 24), 0xffd84a, 0, 5.2, 0); add(sk, new T.SphereGeometry(.55, 18, 12), 0xffd84a, 0, -2.75, .95).scale.z = .6;
+  const wedge = new T.Shape(); wedge.moveTo(0, .55); wedge.lineTo(.62, -.42); wedge.lineTo(-.62, -.42); wedge.lineTo(0, .55); [[0, 1.12, 0], [0, -1.12, Math.PI], [-1.5, 0, Math.PI / 2], [1.5, 0, -Math.PI / 2]].forEach(([x, y, rz]) => add(sk, slab(wedge, .3, .14), 0x59c4c0, x, y - 2.75, 1.05, 0, 0, rz));
+  const icons = [pc, id, cb, mb, sk], rest = [[.22, -.3, 0], [.06, .22, 0], [.1, -.3, .06], [.2, 0, 0], [.1, -.34, .05]], size = [17, 15.4, 17, 16.6, 10.6];
   icons.forEach(g => { g.rotation.order = 'YXZ'; scene.add(g); });
   resizeIcons = () => { ren.setSize(innerWidth, innerHeight, false); cam.right = innerWidth; cam.bottom = -innerHeight; cam.updateProjectionMatrix(); icons.forEach((g, i) => { g.position.set(spots[i][0], -spots[i][1], 0); }); };
-  const amt = [0, 0, 0, 0]; let last = 0, phase = 0;
+  const amt = [0, 0, 0, 0, 0]; let last = 0, phase = 0;
   const spin = ms => { const dt = Math.min(.05, (ms - last) / 1000); last = ms; phase += dt;
-    if (showing === 'menu') { icons.forEach((g, i) => { amt[i] += ((i === sel ? 1 : 0) - amt[i]) * Math.min(1, dt * 7); const a = calm ? 0 : amt[i], p = phase * Math.PI, [x, y, z] = rest[i]; g.rotation.set(x + .1 * a * Math.cos(p), y + .5 * a * Math.sin(p), z - .2 * a * Math.sin(p)); g.scale.setScalar(size[i] * k * (1 + .06 * amt[i])); }); ren.render(scene, cam); }
+    if (showing === 'menu') { icons.forEach((g, i) => { amt[i] += ((i === sel ? 1 : 0) - amt[i]) * Math.min(1, dt * 7); const a = calm ? 0 : amt[i], p = phase * Math.PI, [x, y, z] = rest[i]; g.rotation.set(x + .1 * a * Math.cos(p), y + .5 * a * Math.sin(p), z - .2 * a * Math.sin(p)); g.scale.setScalar(size[i] * k * (1 + .06 * amt[i])); }); live.needsUpdate = true; ren.render(scene, cam); }
     requestAnimationFrame(spin); };
   requestAnimationFrame(spin);
+
+  /* the pocket console: an original design */
+  makeDev = tex => {
+    const cvs = $('#dev'), r2 = new T.WebGLRenderer({canvas: cvs, alpha: true, antialias: true}), sc = new T.Scene(), cm = new T.PerspectiveCamera(14, 1, 1, 200), g = new T.Group(), keys3 = {};
+    r2.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); sc.add(new T.AmbientLight(0xd0d0e4, .72)); const s2 = new T.DirectionalLight(0xffffff, .6); s2.position.set(-.6, .9, 1.3); sc.add(s2); sc.add(g);
+    const fine = (s, d, bv) => { const e = new T.ExtrudeGeometry(s, {depth: d, bevelEnabled: true, bevelSize: bv, bevelThickness: bv, bevelSegments: 6, curveSegments: 28}); e.translate(0, 0, -d / 2); return e; };
+    add(g, fine(egg(3.75, 4.6, -5), 1.1, .45), M(0xd01c5a, {shininess: 70, specular: 0x885566})); add(g, fine(egg(3.88, 4.72, -5.12), .12, .3), 0xf6dbe4);
+    add(g, box(6.5, 4.75, .3, .7, .1), 0x2a2036, 0, 1.3, 1); const scr = new T.Mesh(new T.PlaneGeometry(5.7, 3.8), new T.MeshBasicMaterial({map: tex})); scr.position.set(0, 1.42, 1.17); g.add(scr);
+    add(g, new T.TorusGeometry(.62, .2, 12, 28), 0xffd84a, 0, 5.2, 0); for (let i = -2; i < 3; i++) add(g, cyl(.09, .09, .1, 12), 0x7d0c33, i * .34, 4.15, .98, Math.PI / 2);
+    const tri = new T.Shape(); tri.moveTo(0, .5); tri.lineTo(.56, -.38); tri.lineTo(-.56, -.38); tri.lineTo(0, .5);
+    [['up', 0, 1.12, 0], ['down', 0, -1.12, Math.PI], ['left', -1.5, 0, Math.PI / 2], ['right', 1.5, 0, -Math.PI / 2]].forEach(([n, x, y, rz]) => { const m = add(g, fine(tri, .3, .16), M(0x59c4c0, {shininess: 80}), x, y - 2.75, 1.05, 0, 0, rz); m.userData.k = n; keys3[n] = m; });
+    const mid = add(g, new T.SphereGeometry(.5, 24, 16), M(0xffd84a, {shininess: 80}), 0, -2.75, .98); mid.scale.z = .6; mid.userData.k = 'a'; keys3.a = mid;
+    let mx = 0, my = 0, went = 0; const size2 = () => { const b3 = $('#stage').getBoundingClientRect(); r2.setSize(b3.width, b3.height, false); cm.aspect = b3.width / b3.height; cm.position.z = Math.max(12.9, 9.8 / cm.aspect) / 2 / Math.tan(cm.fov * Math.PI / 360); cm.updateProjectionMatrix(); };
+    addEventListener('resize', () => !$('#game').hidden && size2()); addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+    const ray = new T.Raycaster();
+    return {open() { size2(); went = performance.now(); }, press(n) { if (keys3[n]) keys3[n].userData.t = performance.now(); },
+      hit(e) { const b3 = cvs.getBoundingClientRect(); ray.setFromCamera({x: (e.clientX - b3.left) / b3.width * 2 - 1, y: 1 - (e.clientY - b3.top) / b3.height * 2}, cm); const f = ray.intersectObjects(Object.values(keys3))[0]; return f && f.object.userData.k; },
+      draw(ms, play) { const u = calm ? 1 : Math.min(1, (ms - went) / 700), e = 1 - Math.pow(1 - u, 3), q = calm ? 0 : play ? .25 : 1; g.rotation.set((my * .3 + .05 * Math.sin(ms / 900)) * q, mx * .5 * q + (1 - e) * -3.4, .04 * Math.sin(ms / 1300) * q); g.position.y = (1 - e) * -9; g.scale.setScalar(.35 + .65 * e);
+        for (const n in keys3) { const m = keys3[n]; m.position.z = (n === 'a' ? .98 : 1.05) - (ms - (m.userData.t || -999) < 130 ? .17 : 0); } tex.needsUpdate = true; r2.render(sc, cm); }};
+  };
 } catch (e) { console.warn('3D icons unavailable', e.message); }
 addEventListener('resize', () => { place(); resizeIcons(); }); place(); resizeIcons(); pick(0, true);
 
@@ -352,16 +478,16 @@ const ART = {
  site: ['..######....','.#......#...','#..####..#..','#.#....#.#..','#.#.##.#.#..','#.#.#..#.#..','#.#..##..#..','#..#....#...','.#..#######.','..######.##.','..........##','............'],
 };
 const WORK = [
- ['touch', 'One-touch Autopilot', 'I rebuilt an organization\'s Windows Autopilot program so a new PC takes one touch to deploy. It supports a hybrid environment, where machines answer to both on-premises Active Directory and the cloud, and it works across different job sites.', ['Windows Autopilot', 'Intune', 'Entra ID', 'Hybrid join']],
- ['scan', 'Barcode domain join', 'A tool I built that joins a new PC to the domain with a barcode scanner. Scan, and the join happens automatically, with no walking through the steps by hand on every machine.', ['Active Directory', 'Barcode scanning', 'Automation']],
- ['report', 'Reverse Intune', 'Intune\'s own reports only go so far. I built a reverse Intune tool that gives IT professionals more detailed reporting on the devices they manage.', ['Intune', 'Reporting']],
+ ['touch', 'One-touch Autopilot', 'I rebuilt an organization\'s Windows Autopilot program so a new PC takes one touch to deploy, cutting two hours of manual work to three minutes. It supports a hybrid environment, where machines answer to both on-premises Active Directory and the cloud, and it works across different job sites.', ['Windows Autopilot', 'Intune', 'Entra ID', 'Hybrid join'], ['2 hours', '3 minutes', 'of manual work per PC']],
+ ['scan', 'Barcode domain join', 'A tool I built that joins a new PC to the domain with a barcode scanner. Scan, and the join happens automatically. It takes about two minutes, where onboarding a machine to Entra by hand takes around 15.', ['Active Directory', 'Entra ID', 'Barcode scanning', 'Automation'], ['15 minutes', '2 minutes', 'to onboard a PC']],
+ ['report', 'Reverse Intune', 'Intune shows which devices and users a policy reaches. Going the other way means opening policies one by one to see who turns up. My tool runs that lookup in reverse: pick a user, device or group and it reports the policies and deployments that apply, saving several minutes each time.', ['Intune', 'Reverse lookup', 'Policy reporting']],
  ['shield', 'Intune from scratch', 'I stood up a complete Intune environment for a private investigation agency, starting from nothing. It includes data loss prevention and information security policies to protect sensitive information.', ['Intune', 'Data loss prevention', 'Security policy']],
  ['pad', 'Save file sync', 'Start a game on one device and pick it up on another. I use Syncthing to keep emulator saves in step between my main PC, my living room PC and an AYN Thor Android handheld.', ['Syncthing', 'Emulation', 'Android']],
- ['site', 'This site', 'A portfolio that behaves like a 1998 games console: a startup sequence, a rippling water menu and four 3D icons. The water was rebuilt from measurements of the original menu, wave by wave, and the sound is generated live in the browser.', ['WebGL', 'three.js', 'Web Audio']],
+ ['site', 'This site', 'A portfolio that behaves like a 1998 games console: a startup sequence, a rippling water menu 3D icons and a pocket console that plays Snake. The water was rebuilt from measurements of the original menu, wave by wave, and the sound is generated live in the browser.', ['WebGL', 'three.js', 'Web Audio']],
 ];
 const px = a => `<svg viewBox="0 0 12 12" aria-hidden="true" shape-rendering="crispEdges"><path d="${ART[a].flatMap((r, y) => [...r].map((q, x) => q === '#' ? `M${x} ${y}h1v1h-1z` : '')).join('')}"/></svg>`;
 $('#files').innerHTML = WORK.map((w, i) => `<button id="file-${w[0]}" data-i="${i}">${px(w[0])}${w[1]}</button>`).join('');
-const show = (i, quiet) => { const w = WORK[i]; $$('#files button').forEach((b, j) => b.setAttribute('aria-pressed', j === i)); $('#detail').innerHTML = `<h2>${w[1]}</h2><p>${w[2]}</p><ul class="tags">${w[3].map(t => `<li>${t}</li>`).join('')}</ul>`; if (!quiet) { blip('move'); if (innerWidth <= 760) $('#detail').scrollIntoView({block: 'nearest', behavior: calm ? 'auto' : 'smooth'}); } };
+const show = (i, quiet) => { const w = WORK[i]; $$('#files button').forEach((b, j) => b.setAttribute('aria-pressed', j === i)); $('#detail').innerHTML = `<h2>${w[1]}</h2>${w[4] ? `<div class="stat"><s aria-label="from ${w[4][0]}">${w[4][0]}</s><strong aria-label="to ${w[4][1]}">${w[4][1]}</strong><small>${w[4][2]}</small></div>` : ''}<p>${w[2]}</p><ul class="tags">${w[3].map(t => `<li>${t}</li>`).join('')}</ul>`; if (!quiet) { blip('move'); if (innerWidth <= 760) $('#detail').scrollIntoView({block: 'nearest', behavior: calm ? 'auto' : 'smooth'}); } };
 $$('#files button').forEach(b => b.onclick = () => show(+b.dataset.i)); show(0, true);
 
 /* ================= contact details =================
@@ -371,32 +497,138 @@ const SCRAMBLED = {
   linkedin: [10, 29, 5, 11, 35, 112, 119, 52, 107, 84, 70, 19, 12, 103, 114, 122, 124, 105, 82, 7, 69, 74, 90, 36, 34, 38, 116, 12, 0, 95, 26, 17, 102, 34, 125, 115, 69, 77, 68, 88, 84, 40, 101, 37, 46, 23],
   github: [68, 89, 84, 79, 53, 33, 58, 7, 23, 54, 68, 31, 22, 99, 41, 108, 96, 116, 87, 67, 86],
 };
-for (const id in SCRAMBLED) $('#show-' + id).onclick = e => {
-  if (!e.isTrusted) return; const to = SCRAMBLED[id].map((n, i) => String.fromCharCode(n ^ (37 + i * 7 & 127))).reverse().join(''), mail = id === 'mail';
+const reveal = id => {
+  const to = SCRAMBLED[id].map((n, i) => String.fromCharCode(n ^ (37 + i * 7 & 127))).reverse().join(''), mail = id === 'mail';
   const a = document.createElement('a'), c = document.createElement('button'); a.href = (mail ? 'mail' + 'to:' : 'https://') + to; a.textContent = to.replace(/^www\.|\/$/g, ''); if (!mail) { a.target = '_blank'; a.rel = 'noopener nofollow'; }
   c.className = 'act'; c.textContent = 'Copy';
   c.onclick = async () => { try { await navigator.clipboard.writeText(mail ? to : a.href); c.textContent = 'Copied'; } catch { getSelection().selectAllChildren(a); c.textContent = 'Selected, now copy'; } };
   $('#' + id).replaceChildren(a, c); a.focus({preventScroll: true}); blip('open');
 };
+for (const id in SCRAMBLED) $('#show-' + id).onclick = e => { if (e.isTrusted) reveal(id); };
+
+/* ================= settings ================= */
+$('#colours').innerHTML = Object.entries(COLOURS).map(([k, c]) => `<button id="water-${k}" data-c="${k}"><i style="background:linear-gradient(rgb(${c[1]}),rgb(${c[2]}))"></i>${c[0]}</button>`).join('');
+const hour = $('#hour');
+function showSettings() {
+  $$('#colours button').forEach(e => e.setAttribute('aria-pressed', e.dataset.c === water.colour)); $$('#modes button').forEach(e => e.setAttribute('aria-pressed', e.id === 'mode-' + water.mode));
+  const m = minutes(), t = m / 60, name = t < 5 ? 'Night' : t < 7 ? 'Dawn' : t < 12 ? 'Morning' : t < 13 ? 'Midday' : t < 17 ? 'Afternoon' : t < 19.5 ? 'Sunset' : t < 21 ? 'Dusk' : 'Night';
+  hour.value = m; const s = `${String(Math.floor(t)).padStart(2, 0)}:${String(m % 60).padStart(2, 0)}`; $('#hourtext').textContent = s + ' ' + name; hour.setAttribute('aria-valuetext', s + ', ' + name);
+}
+function change(v) { Object.assign(water, v); try { localStorage.setItem('water', JSON.stringify(water)); } catch {} setMood(); showSettings(); }
+$$('#colours button').forEach(e => e.onclick = () => { change({colour: e.dataset.c}); blip('move'); });
+$$('#modes button').forEach(e => e.onclick = () => { const mode = e.id.slice(5); change(mode === 'manual' ? {mode, at: minutes()} : {mode}); blip('move'); });
+hour.oninput = () => change({mode: 'manual', at: +hour.value}); showSettings();
+
+/* ================= the 48x32 one-bit screen ================= */
+const F35 = {}; '0:75557 1:26227 2:71747 3:71717 4:55711 5:74717 6:74757 7:71111 8:75757 9:75717 A:25755 B:65656 C:34443 D:65556 E:74747 F:74744 G:34553 H:55755 I:72227 K:55655 L:44447 M:57755 N:65555 O:25552 P:65644 R:65655 S:34216 T:72222 U:55557 V:55552 W:55775 Y:55222'.split(' ').forEach(s => F35[s[0]] = [...s.slice(2)].map(Number));
+const bits = () => new Uint8Array(48 * 32);
+const dot = (s, x, y, v = 1) => { x |= 0; y |= 0; if (x >= 0 && y >= 0 && x < 48 && y < 32) s[y * 48 + x] = v; };
+const fill = (s, x, y, w, h2, v = 1) => { for (let j = 0; j < h2; j++) for (let i = 0; i < w; i++) dot(s, x + i, y + j, v); };
+const frameBox = (s, x, y, w, h2) => { fill(s, x, y, w, 1); fill(s, x, y + h2 - 1, w, 1); fill(s, x, y, 1, h2); fill(s, x + w - 1, y, 1, h2); };
+const bigN = (s, x, y) => { fill(s, x, y, 2, 10); fill(s, x + 5, y, 2, 10); for (let i = 0; i < 5; i++) fill(s, x + 1 + i, y + 1 + i * 1.5, 1, 3); };
+const text = (s, str, x, y, z = 1) => [...str].forEach((ch, i) => z === 2 && ch === 'N' ? bigN(s, x + i * 8, y) : (F35[ch] || []).forEach((r, j) => { for (let k2 = 0; k2 < 3; k2++) if (r >> 2 - k2 & 1) fill(s, x + (i * 4 + k2) * z, y + j * z, z, z); }));
+const sprite = (s, rows, x, y, z = 1) => rows.forEach((r, j) => [...r].forEach((q, i) => q === '#' && fill(s, x + i * z, y + j * z, z, z)));
+
+/* small scenes for the corner screen, one per section */
+const SCENES = {
+  menu(s, n) { text(s, 'SNAKE', 4, 6, 2); if (n % 8 < 5) text(s, 'PLAY', 17, 20); for (let i = 0; i < 9; i++) { const p = (n * 2 + i) % 156, [x, y] = p < 47 ? [p, 0] : p < 78 ? [47, p - 47] : p < 125 ? [125 - p, 31] : [0, 156 - p]; dot(s, x, y); } },
+  projects(s, n) { sprite(s, ART.touch, 12, 1, 2); fill(s, 15, 5, 18, 11, 0); const w = n % 14; for (let i = 0; i < 3; i++) fill(s, 17, 7 + i * 3, Math.max(0, Math.min([12, 8, 14][i], (w - i * 3) * 4)), 1); frameBox(s, 4, 27, 40, 4); fill(s, 5, 28, Math.round(38 * w / 13), 2); },
+  about(s, n) { frameBox(s, 14, 5, 20, 21); [[14,5],[33,5],[14,25],[33,25]].forEach(([x, y]) => dot(s, x, y, 0)); fill(s, 15, 5, 18, 5); const b2 = n % 16 === 0; [19, 27].forEach(x => fill(s, x, b2 ? 15 : 13, 2, b2 ? 1 : 3)); fill(s, 20, 21, 8, 1); dot(s, 19, 20); dot(s, 28, 20); const u = n % 4 < 2 ? 0 : 2; fill(s, 39 + u, 10, 3, 5); fill(s, 38 + u / 2, 15, 3, 6); text(s, 'HI', 3, 4 + (n % 8 < 4 ? 0 : 1)); },
+  resume(s, n) { frameBox(s, 12, 1, 24, 30); fill(s, 15, 4, 6, 6); const w = n % 26; [[23,5,10],[23,8,8],[15,13,18],[15,16,16],[15,19,18],[15,22,13],[15,25,17]].forEach(([x, y, l], i) => { const q = Math.max(0, Math.min(l, (w - i * 3) * 6)); fill(s, x, y, q, 1); if (q && q < l) { for (let k2 = 0; k2 < 5; k2++) fill(s, x + q + k2, y - 1 - k2, 2, 1); } }); },
+  contact(s, n) { const x = n * 2 % 78 - 28, y = 9 + Math.round(2 * Math.sin(n / 3)); frameBox(s, x, y, 24, 15); for (let i = 0; i < 12; i++) { dot(s, x + i, y + i * .7); dot(s, x + 23 - i, y + i * .7); } [2, 7, 12].forEach((d, i) => fill(s, x - 9 + i % 2 * 3, y + d, 6 - i % 2, 1)); },
+  settings(s, n) { const m = minutes() / 1440, day = m > .26 && m < .8, a2 = Math.PI * (day ? (m - .26) / .54 : ((m + .2) % 1) / .46), x = 24 - Math.round(17 * Math.cos(a2)), y = 22 - Math.round(15 * Math.sin(a2)); for (let j = -4; j < 5; j++) for (let i = -4; i < 5; i++) if (i * i + j * j < 15 && (day || (i - 2) * (i - 2) + (j + 1) * (j + 1) > 9)) dot(s, x + i, y + j); if (!day) [[5,4],[14,9],[40,5],[33,12],[23,3]].forEach(([p, q], i) => (n + i * 3) % 9 && dot(s, p, q)); fill(s, 0, 24, 48, 8, 0); for (let r = 0; r < 3; r++) for (let i = 0; i < 48; i++) dot(s, i, 25 + r * 3 + Math.round(Math.sin((i + n * (r + 1)) / 3)), i % (r + 2) ? 1 : 0); },
+};
+const mini = $('#pocket canvas').getContext('2d'); let beatN = 3;
+const paintMini = () => { const s = bits(), im = mini.createImageData(48, 32); SCENES[showing](s, beatN); s.forEach((v, i) => im.data.set(v ? [21, 23, 28, 255] : [233, 236, 228, 255], i * 4)); mini.putImageData(im, 0, 0); };
+setInterval(() => { if (calm || document.hidden || !$('#game').hidden) return; beatN++; paintMini(); }, 160);
+
+/* ================= snake ================= */
+const lcd = $('#lcd'), lc = lcd.getContext('2d', {alpha: false}), COLS = 15, ROWS = 7, DIR = {up: [0,-1], down: [0,1], left: [-1,0], right: [1,0]};
+let snake = [], turns = [], dir = 'right', food = 0, pts = 0, best = 0, state = 'title', wait = 0, seen = 0, ticks = 0, dev = null, gameRaf = 0; try { best = +localStorage.getItem('snake') || 0; } catch {}
+const feed = () => { const free = []; for (let i = 0; i < COLS * ROWS; i++) if (!snake.includes(i)) free.push(i); food = free.length ? free[Math.floor(Math.random() * free.length)] : -1; };
+const fresh = () => { snake = [49, 48, 47]; dir = 'right'; turns = []; pts = 0; feed(); state = 'play'; wait = 0; };
+function gameOver() { state = 'over'; ticks = 0; if (pts > best) { best = pts; try { localStorage.setItem('snake', best); } catch {} } blip('over'); $('#say').textContent = `Game over. Score ${pts}. Best ${best}.`; }
+function step() {
+  if (turns.length) dir = turns.shift(); const [dx, dy] = DIR[dir], x = snake[0] % COLS + dx, y = Math.floor(snake[0] / COLS) + dy, n = y * COLS + x, eat = n === food;
+  if (x < 0 || y < 0 || x >= COLS || y >= ROWS || snake.slice(0, eat ? undefined : -1).includes(n)) return gameOver();
+  snake.unshift(n); if (eat) { pts++; blip('eat'); feed(); if (food < 0) gameOver(); } else snake.pop();
+}
+function gameKey(n) {
+  if (dev) dev.press(n);
+  if (n === 'a') { if (state === 'play') state = 'pause'; else if (state === 'pause') state = 'play'; else if (state === 'title' || ticks > 4) { fresh(); blip('move'); } return; }
+  if (state !== 'play') return; const last = turns.length ? turns[turns.length - 1] : dir; if (n !== last && DIR[n][0] !== -DIR[last][0] && turns.length < 2) turns.push(n);
+}
+const pad3 = n => String(n).padStart(3, 0);
+function screen() {
+  const s = bits(), blink = ticks % 6 < 4;
+  if (state === 'title') { text(s, 'SNAKE', 4, 5, 2); if (blink) text(s, 'START', 14, 19); text(s, 'HI ' + pad3(best), 12, 26); }
+  else {
+    text(s, pad3(pts), 1, 1); text(s, 'HI ' + pad3(best), 24, 1); frameBox(s, 0, 8, 48, 24);
+    const px2 = i => [2 + i % COLS * 3, 10 + Math.floor(i / COLS) * 3];
+    snake.forEach((c2, i) => { const [x, y] = px2(c2); if (state === 'over' && !blink) return; fill(s, x, y, 2, 2); if (i) { const [u, v] = px2(snake[i-1]); fill(s, Math.min(x, u), Math.min(y, v), Math.abs(x - u) + 2, Math.abs(y - v) + 2); } });
+    if (food >= 0 && state !== 'over') { const [x, y] = px2(food); dot(s, x, y); dot(s, x + 1, y + 1); if (blink) { dot(s, x + 1, y); dot(s, x, y + 1); } }
+    if (state === 'pause' || (state === 'over' && ticks > 4)) { const w = state === 'pause' ? 'PAUSE' : 'OVER', l = w.length * 4 + 3; fill(s, 24 - l / 2 - 1, 15, l + 2, 11, 0); frameBox(s, Math.floor(24 - l / 2), 16, l, 9); text(s, w, Math.floor(24 - l / 2) + 2, 18); }
+  }
+  lc.fillStyle = '#d5d9cf'; lc.fillRect(0, 0, 480, 320); for (let i = 0; i < 1536; i++) { lc.fillStyle = s[i] ? '#15171c' : '#e9ece4'; lc.fillRect(i % 48 * 10, Math.floor(i / 48) * 10, 9.4, 9.4); }
+}
+function loop(ms) {
+  const dt = Math.min(100, ms - seen); seen = ms; wait += dt; const pace = state === 'play' ? Math.max(115, 250 - pts * 4) : 120;
+  if (wait >= pace) { wait -= pace; ticks++; if (state === 'play') step(); screen(); } if (dev) dev.draw(ms, state === 'play'); gameRaf = requestAnimationFrame(loop);
+}
+let opener = null;
+function openGame() {
+  if (!$('#game').hidden) return; opener = showing === 'menu' ? links[4] : $('#pocket'); $('#game').hidden = false; lock(true); state = 'title'; ticks = 0; screen();
+  if (!dev && makeDev) try { const t = new THREE.CanvasTexture(lcd); t.magFilter = THREE.NearestFilter; t.anisotropy = 4; dev = makeDev(t); } catch (e) { console.warn(e.message); }
+  lcd.hidden = !!dev; $('#dev').hidden = !dev; if (dev) dev.open(); seen = performance.now(); gameRaf = requestAnimationFrame(loop); blip('open'); $('#shut').focus({preventScroll: true});
+}
+function shutGame() { cancelAnimationFrame(gameRaf); $('#game').hidden = true; lock(false); blip('back'); opener.focus({preventScroll: true}); }
+$('#pocket').onclick = openGame; links[4].onclick = e => { e.preventDefault(); openGame(); }; $('#shut').onclick = shutGame; document.addEventListener('visibilitychange', () => { if (document.hidden && state === 'play') state = 'pause'; });
+const tri2 = r => `<svg viewBox="0 0 10 10" aria-hidden="true"><path transform="rotate(${r} 5 5)" d="M5 1 9.5 8.5H.5z"/></svg>`;
+$('#pad').innerHTML = [['up', 1, 2, 0], ['left', 2, 1, 270], ['right', 2, 3, 90], ['down', 3, 2, 180]].map(([n, r, c2, d]) => `<button data-k="${n}" aria-label="${n}" style="grid-area:${r}/${c2}">${tri2(d)}</button>`).join('') + '<button class="go" data-k="a" style="grid-area:2/2">Start</button>';
+$$('#pad button').forEach(e => { e.onpointerdown = q => { q.preventDefault(); gameKey(e.dataset.k); }; e.onclick = q => { if (!q.detail) gameKey(e.dataset.k); }; });
+let grab = null; $('#stage').onpointerdown = e => { const n = dev && dev.hit(e); if (n) gameKey(n); else { grab = [e.clientX, e.clientY]; if (state !== 'play') gameKey('a'); } };
+addEventListener('pointermove', e => { if (!grab || $('#game').hidden) return; const x = e.clientX - grab[0], y = e.clientY - grab[1]; if (Math.max(Math.abs(x), Math.abs(y)) > 26) { gameKey(Math.abs(x) > Math.abs(y) ? (x > 0 ? 'right' : 'left') : (y > 0 ? 'down' : 'up')); grab = [e.clientX, e.clientY]; } }); addEventListener('pointerup', () => grab = null);
 
 /* ================= moving around ================= */
 $$('.back').forEach(b => b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4 3 11l7 7M4 11h10a6 6 0 0 1 6 6v3"/></svg>Back');
 function route(first) {
-  const id = ['projects', 'about', 'resume', 'contact'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'menu', was = showing; showing = id;
-  $('#menu').hidden = id !== 'menu'; $('#icons').hidden = $('footer').hidden = id !== 'menu'; $('main').hidden = id === 'menu'; $$('main>section').forEach(s => s.hidden = s.id !== id); $('main').scrollTop = 0;
-  if (first !== true && was !== id) { blip(id === 'menu' ? 'back' : 'open'); if (id === 'menu') links.find(a => a.hash === '#' + was)?.focus({preventScroll: true}); else $('#' + id + ' .back').focus({preventScroll: true}); }
+  const id = ['projects', 'about', 'resume', 'contact', 'settings'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'menu', was = showing; showing = id;
+  $('#menu').hidden = id !== 'menu'; $('#icons').hidden = $('footer').hidden = id !== 'menu'; $('#pocket').hidden = id === 'menu'; $('main').hidden = id === 'menu'; $$('main>section').forEach(s => s.hidden = s.id !== id); $('main').scrollTop = 0; paintMini();
+  if (first !== true && was !== id) { blip(id === 'menu' ? 'back' : 'open'); if (id === 'menu') (links.find(a => a.hash === '#' + was) || $('#tosettings')).focus({preventScroll: true}); else $('#' + id + ' .back').focus({preventScroll: true}); }
 }
 addEventListener('hashchange', route); route(true);
 function press(b) {
+  if (!$('#game').hidden) { b === 'b' ? shutGame() : gameKey(b); return; }
   if (booting) { if (b === 'a' || b === 'b') $('#skip').click(); return; } if (!$('#go').hidden) { $('#go').click(); return; }
-  if (showing === 'menu') { if (b === 'a') location.hash = links[sel].hash; const n = {left: sel & ~1, right: sel | 1, up: sel & ~2, down: sel | 2}[b]; if (n !== undefined && n !== sel) links[n].focus(); }
-  else if (b === 'b') location.hash = 'menu';
-  else if (showing === 'projects') { const bs = $$('#files button'), i = bs.findIndex(e => e.getAttribute('aria-pressed') === 'true'), n = i + ({left: -1, right: 1, up: -3, down: 3}[b] || 0); if (n !== i && bs[n]) { bs[n].focus(); show(n); } }
-  else if (b === 'up' || b === 'down') $('main').scrollBy(0, b === 'up' ? -80 : 80);
+  const at = document.activeElement, main = $('main');
+  if (showing === 'menu') {
+    const all = [...links, $('#sound'), $('#replay'), $('#tosettings')], i = all.indexOf(at) < 0 ? sel : all.indexOf(at); if (b === 'a') return all[i].click(); if (b === 'b') return;
+    const n = [{right: 1, down: 3}, {left: 0, right: 2, up: 0, down: 3}, {left: 1, down: 4}, {up: 0, right: 4, down: 5}, {up: 2, left: 3, down: 7}, {up: 3, right: 6}, {up: 1, left: 5, right: 7}, {up: 4, left: 6}][i][b];
+    if (n !== undefined) { all[n].focus(); if (n > 4) blip('move'); } return;
+  }
+  if (b === 'b') { location.hash = 'menu'; return; }
+  if (b === 'a') { const id = at && at.id.startsWith('show-') && at.id.slice(5); if (id) reveal(id); else if (at && at !== document.body) at.click(); return; }
+  const go = e => { e.focus({preventScroll: true}); e.scrollIntoView({block: 'nearest'}); blip('move'); }, files = $$('#files button'), fi = files.indexOf(at);
+  if (fi >= 0) { const n = fi + {left: -1, right: 1, up: -3, down: 3}[b]; if (files[n]) { files[n].focus(); show(n); } else if (n < 0) go($('#projects .back')); else if (b === 'down') main.scrollBy(0, 90); return; }
+  if (at === hour && (b === 'left' || b === 'right')) { hour.value = +hour.value + (b === 'left' ? -30 : 30); hour.oninput(); return; }
+  const list = [...$('#' + showing).querySelectorAll('a,button,summary,input')].filter(e => e.offsetParent), i = list.indexOf(at), side = b === 'left' || b === 'right';
+  if (side && !(at && at.closest('.pick,.veil'))) return; let n = i + (b === 'down' || b === 'right' ? 1 : -1);
+  if (!side && at && at.closest('.pick,.veil')) { const box2 = at.closest('.pick,.veil'); while (list[n] && box2.contains(list[n])) n += b === 'down' ? 1 : -1; }
+  const t = list[Math.max(0, n)], r = main.getBoundingClientRect(), q = t && t.getBoundingClientRect();
+  if (!side && (!t || (b === 'down' ? q.top > r.bottom - 30 : q.bottom < r.top + 10))) main.scrollBy(0, b === 'down' ? 110 : -110); else if (t && t !== at) go(t);
 }
-addEventListener('keydown', e => { const b = {ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down', Escape: 'b'}[e.key]; if (!$('#go').hidden && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); $('#go').click(); } else if (b) { e.preventDefault(); press(b); } });
-const held = {}; setInterval(() => { let ps = []; try { ps = navigator.getGamepads ? [...navigator.getGamepads()].filter(Boolean) : []; } catch {} if (!ps.length) return; const g = ps[0], d = i => g.buttons[i] && g.buttons[i].pressed, st = {a: d(0), b: d(1), up: d(12) || g.axes[1] < -.6, down: d(13) || g.axes[1] > .6, left: d(14) || g.axes[0] < -.6, right: d(15) || g.axes[0] > .6}; for (const q in st) { if (st[q] && !held[q]) press(q); held[q] = st[q]; } }, 40);
-const clock = () => { const d = new Date(), z = n => String(n).padStart(2, 0); $('#clock').textContent = `${z(d.getMonth()+1)}/${z(d.getDate())}/${d.getFullYear()} ${z(d.getHours())}:${z(d.getMinutes())}:${z(d.getSeconds())}`; $('#clock').dateTime = d.toISOString(); }; const beat = () => { clock(); setTimeout(beat, 1005 - Date.now() % 1000); }; beat();
+addEventListener('pointerdown', () => document.body.classList.remove('pad'), true);
+addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return; const playing = !$('#game').hidden, k2 = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+  const b = {ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down', Escape: 'b'}[k2] || (playing && {a: 'left', d: 'right', w: 'up', s: 'down', ' ': 'a', p: 'a', Enter: document.activeElement === $('#shut') && state === 'play' ? 0 : 'a'}[k2]);
+  if (!$('#go').hidden && !bootEl.hidden && !booting) { if (k2 !== 'Tab') { e.preventDefault(); $('#go').click(); } } else if (b) { e.preventDefault(); if (e.repeat && playing) return; document.body.classList.add('pad'); press(b); }
+});
+const held = {}; setInterval(() => {
+  let g = null; try { g = navigator.getGamepads ? [...navigator.getGamepads()].find(p => p && p.connected) : null; } catch {} if (!g) return;
+  const d = i => !!(g.buttons[i] && g.buttons[i].pressed), x = g.axes[0] || 0, y = g.axes[1] || 0, st = {a: d(0) || d(9), b: d(1), up: d(12) || y < -.6, down: d(13) || y > .6, left: d(14) || x < -.6, right: d(15) || x > .6}, now2 = performance.now();
+  for (const q in st) { if (!st[q]) held[q] = 0; else if (!held[q] || (q.length > 1 && $('#game').hidden && now2 > held[q])) { const first = !held[q]; held[q] = now2 + (first ? 380 : 120); document.body.classList.add('pad'); press(q); } }
+}, 30);
+const clock = () => { const d = new Date(), z = n => String(n).padStart(2, 0); $('#clock').textContent = `${z(d.getMonth()+1)}/${z(d.getDate())}/${d.getFullYear()} ${z(d.getHours())}:${z(d.getMinutes())}:${z(d.getSeconds())}`; $('#clock').dateTime = d.toISOString(); if (d.getSeconds() === 0 && water.mode === 'live') { setMood(); showSettings(); } }; const beat = () => { clock(); setTimeout(beat, 1005 - Date.now() % 1000); }; beat();
 
 /* ================= power on =================
    Browsers hold sound back until the first press, so with sound on the page waits for one. */
